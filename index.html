@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large"><meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#100f10"><meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; font-src 'self' file:; style-src 'self' file:; media-src 'self' file:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Back in View — Posture and habit tracker for Mac</title><meta name="description" content="Get real-time posture feedback on your Mac with an external webcam at your side. Track forward leans, raised shoulders, hand-to-face gestures and breaks.">
+<link rel="canonical" href="https://dkharlanau.github.io/back-in-view/">
+<meta property="og:site_name" content="Back in View">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dkharlanau.github.io/back-in-view/">
+<meta property="og:title" content="Back in View — Posture and habit tracker for Mac">
+<meta property="og:description" content="Get real-time posture feedback on your Mac with an external webcam at your side. Track forward leans, raised shoulders, hand-to-face gestures and breaks.">
+<meta property="og:image" content="https://dkharlanau.github.io/back-in-view/assets/share.jpg">
+<meta property="og:image:alt" content="A wooden mannequin leans towards a Mac as five lights in its back change colour. An external side camera follows its posture.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Dzmitryi Kharlanau">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="edition.css">
+
+
+<noscript><link rel="stylesheet" href="static.css"></noscript>
+</head><body class="landing"><a href="#main" class="skip">Skip to content</a>
+<div id="top">
+ <header class="wrap mast"><a class="word" href="#top"><img src="assets/mark.svg" alt="" width="32" height="32">Back in View</a>
+<button class="mobile" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
+<nav aria-label="Main" id="nav">
+<a href="#mac">Mac app</a>
+<a href="#research">Research</a>
+<a href="guide.html">Field guide <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+<a class="mobilePartners" href="#partners">Partner with me <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down-right" aria-hidden="true"><path d="m7 7 10 10"></path><path d="M17 7v10H7"></path></svg></a></nav>
+<a class="outline" href="#partners">Partner with me <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down-right" aria-hidden="true"><path d="m7 7 10 10"></path><path d="M17 7v10H7"></path></svg></a></header>
+ <main id="main">
+ <div class="opening">
+ <div class="hero wrap">
+  <div class="heroCopy">
+   <div class="kicker">Posture &amp; habit tracker for Mac</div>
+   <h1><span>A quiet</span> <em>nudge.</em></h1>
+   <p>Built for an external webcam at your side. Get real-time feedback when you lean in, raise a shoulder or bring a hand to your face.</p>
+   <div class="row actions"><a class="pill" href="#mac">How it works <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down" aria-hidden="true"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg></a><button class="watch" id="showTracking"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-play lucide-play-circle" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"></path><circle cx="12" cy="12" r="10"></circle></svg> Play demo</button></div>
+  </div>
+  <figure class="cameraStage" id="setup">
+   <div class="deskStudy"><video id="openingFilm" muted loop playsinline preload="none" poster="assets/edition/figure.webp" width="2016" height="1638" aria-label="A wooden artist’s mannequin leans towards a laptop. Five ivory pieces inside its back turn red on a forward lean. The laptop shows a recording from the Mac app."><source src="assets/edition/figure-small.mp4" media="(max-width: 650px)" type="video/mp4"><source src="assets/edition/figure.mp4" type="video/mp4"></video><svg id="vectors" aria-hidden="true" viewBox="0 0 1000 812.5">
+   <defs><linearGradient id="spread"><stop stop-color="#fbb062" stop-opacity=".24"/><stop offset="1" stop-color="#ffba69" stop-opacity=".004"/></linearGradient></defs>
+   <path class="leader" d="M111 167V223 M753 167V240"/>
+   <path class="cone" id="cone" d="M126 289L497 265L456 397Z"/>
+   <path class="trace" id="trace" d="M497 265L456 397"/>
+   <circle id="ear" cx="497" cy="265" r="5"/><circle id="shoulder" cx="456" cy="397" r="5"/>
+   </svg>
+   <a class="setupLabel" href="#placement">Side camera <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down" aria-hidden="true"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg></a>
+   <button class="appLabel" id="openScreen">Mac app <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-maximize-2" aria-hidden="true"><path d="M15 3h6v6"></path><path d="m21 3-7 7"></path><path d="m3 21 7-7"></path><path d="M9 21H3v-6"></path></svg></button>
+   <button class="screenLink" aria-label="Play the Mac app tracking replay" tabindex="-1" id="laptopHit"></button>
+   <div class="liveMetrics"><a href="#readout" class="metricsLabel">Analysis <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down" aria-hidden="true"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg></a>
+   <div>Head <b id="headShift">−4%</b></div><div>Shoulder <b id="shoulderShift">−1%</b></div></div>
+   </div>
+
+   <div class="manual"><button class="round transport" id="start" aria-label="Play motion study"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pause" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1"></rect><rect x="5" y="3" width="5" height="18" rx="1"></rect></svg></button>
+   <div class="seek"><div><label for="motion">Move the figure</label><output id="state" for="motion" aria-live="off">Ease back</output></div>
+   <input id="motion" type="range" min="0" max="66" value="55" aria-label="Simulate a lean"></div>
+   <button class="round" id="homePose" aria-label="Reset figure"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg></button></div>
+  </figure>
+ </div>
+ <noscript><div class="wrap offline"><a class="under" href="assets/edition/figure.mp4">Play the mannequin animation <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-play lucide-play-circle" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"></path><circle cx="12" cy="12" r="10"></circle></svg></a></div></noscript>
+ <div class="heroFoot wrap"><a href="#mac"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down" aria-hidden="true"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg> Inside the Mac app</a><span>Simulated poses &nbsp; · &nbsp; Camera off</span></div>
+</div>
+<div class="paper" id="mac">
+ <section class="wrap section tour" aria-labelledby="macTitle">
+  <div class="tourTop">
+   <div><div class="eyebrow"><img src="assets/icon.png" width="40" height="40" alt="">The Mac app &nbsp; / &nbsp; Private build</div>
+   <h2 id="macTitle">Feedback <em>as you work.</em></h2></div>
+   <p>Track repeated shoulder lifts, hand-to-face gestures and time since your last break. Review when you tend to lean in most.</p>
+  </div>
+  <div class="choices" id="views" role="group" aria-label="App tour">
+  <button aria-pressed="true"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-line" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><path d="M7 12h10"></path></svg>Tracking</button><button aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-timer" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2"></line><line x1="12" x2="15" y1="14" y2="11"></line><circle cx="12" cy="14" r="8"></circle></svg>Focus</button><button aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wind" aria-hidden="true"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"></path><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"></path><path d="M9.8 4.4A2 2 0 1 1 11 8H2"></path></svg>Breathing</button><button aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-column lucide-bar-chart-3" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>Analytics</button></div>
+  <div class="appGrid">
+   <figure class="app">
+    <div class="shot">
+     <video id="appFilm" playsinline muted loop preload="none" src="assets/edition/tracking.mp4" poster="assets/edition/tracking.webp" width="1280" height="834" aria-label="The Mac app tracking the wooden mannequin in profile"></video>
+     <img loading="lazy" id="appImage" src="assets/edition/analytics.webp" alt="App chart of a sample day with the largest forward lean share at 14:00" hidden>
+    </div>
+    <figcaption><span id="buildLabel">SPINE 1.0 · Build 9 · 3D mannequin · Replay</span>
+    <button id="toggleApp" class="round transport" aria-label="Play app replay"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pause" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1"></rect><rect x="5" y="3" width="5" height="18" rx="1"></rect></svg></button>
+    <button id="zoomApp" class="round" aria-label="Enlarge app view"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-maximize-2" aria-hidden="true"><path d="M15 3h6v6"></path><path d="m21 3-7 7"></path><path d="m3 21 7-7"></path><path d="M9 21H3v-6"></path></svg></button></figcaption>
+   </figure>
+   <div class="tourCopy" aria-live="polite">
+    <h3 id="tourTitle">A cue you can act on.</h3>
+    <p id="tourBody">Sit comfortably for three seconds to set your reference. When you lean in, the five segments on your Mac bend forward. Shift back and they straighten. If a lean lasts, the app can remind you to ease back.</p>
+    <div id="drill" class="choices" role="group" aria-label="Choose analytics detail" hidden><button aria-pressed="true">All day</button><button aria-pressed="false">14:00</button></div>
+    <p class="hint" id="macHint">Recording of the Mac app following a 3D mannequin. Playback is sped up. The app loses sight of the near wrist and far elbow.</p>
+    <noscript><div class="offline">
+ <a href="assets/edition/tracking.mp4">Watch tracking</a>
+ <a href="assets/edition/concentrate.mp4">Focus</a>
+ <a href="assets/edition/breathing.mp4">Breathing</a>
+ <a href="assets/edition/analytics.webp">Analytics</a>
+ </div></noscript>
+ <button class="under" id="nextApp">Next · Focus <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button>
+   </div>
+  </div>
+ <details id="readout"><summary>How to read the animation <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></summary>
+ <p>The dotted line joins the estimated head and shoulder positions. Select a pose to see what the Mac app picked up from the wooden figure.</p>
+ <div class="samples"><button class="sample" data-sample="0" aria-label="Open reference in the app"><img loading="lazy" decoding="async" src="assets/edition/lab0.webp" alt=""><span>Reference <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-maximize-2" aria-hidden="true"><path d="M15 3h6v6"></path><path d="m21 3-7 7"></path><path d="m3 21 7-7"></path><path d="M9 21H3v-6"></path></svg></span><small>Head 0% &nbsp; · &nbsp; Shoulder 0%</small></button><button class="sample" data-sample="1" aria-label="Open moving closer in the app"><img loading="lazy" decoding="async" src="assets/edition/lab1.webp" alt=""><span>Moving closer <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-maximize-2" aria-hidden="true"><path d="M15 3h6v6"></path><path d="m21 3-7 7"></path><path d="m3 21 7-7"></path><path d="M9 21H3v-6"></path></svg></span><small>Head −1% &nbsp; · &nbsp; Shoulder 0%</small></button><button class="sample" data-sample="2" aria-label="Open forward lean in the app"><img loading="lazy" decoding="async" src="assets/edition/lab2.webp" alt=""><span>Forward lean <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-maximize-2" aria-hidden="true"><path d="M15 3h6v6"></path><path d="m21 3-7 7"></path><path d="m3 21 7-7"></path><path d="M9 21H3v-6"></path></svg></span><small>Head −6% &nbsp; · &nbsp; Shoulder −2%</small></button></div>
+ <div class="methods"><p><b>Head</b> shows how far the head rose or fell as a percentage of picture height. <b>Shoulder</b> shows the same change for the right shoulder. Both are relative to the starting pose.</p>
+ <p>Ivory marks the reference and red highlights a forward lean. The five pieces illustrate the movement. A side camera can’t see vertebrae or judge whether a position is healthy.</p></div>
+ <p class="limits">The app couldn’t consistently locate the near wrist or far elbow. It briefly waited for a fresh frame. The opening pairs each rendered pose with its readings from the forward movement and plays them in reverse on the return.</p>
+ <a href="guide/landmarks.html" class="under">Try the angle calculation <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></details>
+ </section>
+</div>
+<section class="wrap placement" id="placement">
+ <div class="diagram"><div class="eyebrow">The setup &nbsp; / &nbsp; From above</div>
+ <svg viewBox="0 0 630 400" role="img" aria-label="From above, a webcam on a shelf left of the chair faces the wooden figure at right angles to the monitor.">
+ <defs><linearGradient id="fov"><stop stop-color="#ee9953" stop-opacity=".62"/><stop offset="1" stop-color="#ee9953" stop-opacity=".035"/></linearGradient><pattern id="ruler" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 0H20V20" fill="none" stroke="#fff" opacity=".084"/></pattern></defs>
+ <path fill="url(#ruler)" d="M0 0h630v400H0z"/>
+ <g fill="#262222" stroke="#887769" stroke-width="1.6">
+ <rect x="229" y="32" width="353" height="155" rx="11"/><rect x="314" y="37" width="187" height="13" rx="4" fill="#ddd3c8"/><path d="M337 57h145" stroke="#ecb271" stroke-width="3"/>
+ <rect x="341" y="126" width="125" height="42" rx="5"/><path d="M351 135h105m-105 8h105m-105 8h105m-92 9h80" stroke-dasharray="5 3"/>
+ <rect x="488" y="125" rx="12" width="24" height="36"/>
+ <rect x="300" y="212" width="212" height="124" rx="35"/><rect x="309" y="315" width="194" height="28" rx="13"/>
+ <path d="M345 258L331 234L366 162 M468 258L479 234L443 162" fill="none" stroke="#726257" stroke-linecap="round" stroke-linejoin="round" stroke-width="26"/>
+ <ellipse cx="406" cy="264" rx="91" ry="42" fill="#4c413a"/><ellipse cx="406" cy="230" rx="42" ry="49" fill="#2c2625" stroke="#d2bda2"/>
+ <rect x="56" y="169" width="83" height="132" rx="7"/><rect x="85" y="194" width="46" height="81" rx="10" fill="#161514"/><rect x="124" y="214" width="17" height="40" rx="4" fill="#deaf7e"/>
+ </g><path d="M142 234L416 126V322Z" fill="url(#fov)"/>
+ <path d="M142 234H406V60M385 234v-21h21" fill="none" stroke="#ffbc7d" stroke-width="2" stroke-dasharray="5 5" class="beam"/>
+ <g fill="#fcdfbd" text-anchor="middle" font-size="17"><text x="405" y="94">Monitor</text><text x="410" y="378">Chair</text><text x="103" y="328">Side shelf</text><text x="103" y="145">Webcam</text><text x="335" y="222">90°</text></g></svg>
+ </div>
+ <div class="steps"><h2>Designed for a<br><em>side camera.</em></h2>
+ <p>A side view shows how far your head moves forward relative to your shoulders. Place an external USB webcam on a shelf to your left or right at shoulder height.</p>
+ <p>Keep your head, shoulder, elbow and near wrist in view. Choose which way you face and select Calibrate. Repeat if the chair or camera moves.</p>
+ <button id="openSetup" class="under">See tracking settings <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-maximize-2" aria-hidden="true"><path d="M15 3h6v6"></path><path d="m21 3-7 7"></path><path d="m3 21 7-7"></path><path d="M9 21H3v-6"></path></svg></button></div>
+</section>
+<section id="research" class="research">
+ <div class="wrap section">
+  <div class="researchHead"><div class="eyebrow">Research &nbsp; / &nbsp; In development</div>
+   <h2>What if the shape <em>left the screen?</em></h2>
+   <p>I’m designing a desk sculpture with five ivory sections. Could a small bend catch your eye when the app is out of sight?</p>
+   <p class="hint">A design simulation. The physical device is still in development.</p>
+   <a href="#partners" class="under">Join the research <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down-right" aria-hidden="true"><path d="m7 7 10 10"></path><path d="M17 7v10H7"></path></svg></a></div>
+   <figure id="try" class="duet">
+   <video id="duet" muted loop playsinline preload="none" poster="assets/edition/posture.webp" width="1640" height="1090" aria-label="A wooden mannequin leans over a keyboard. Five ivory segments bend with it and return upright."><source src="assets/edition/posture-small.mp4" media="(max-width: 650px)" type="video/mp4"><source src="assets/edition/posture.mp4" type="video/mp4"></video>
+   <noscript><a href="assets/edition/posture.mp4" class="under">Play the simulation <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-play lucide-play-circle" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"></path><circle cx="12" cy="12" r="10"></circle></svg></a></noscript><div class="manual"><button class="round" id="auto" aria-label="Play simulation"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pause" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1"></rect><rect x="5" y="3" width="5" height="18" rx="1"></rect></svg></button>
+    <div class="seek"><div><label for="lean">Move the figure</label><output id="result" for="lean" aria-live="off">Leaning in</output></div>
+    <input id="lean" type="range" min="0" max="66" value="55" aria-label="Simulated forward lean"></div>
+    <button class="round" aria-label="Reset posture" id="reset"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rotate-ccw" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg></button></div>
+  </figure>
+ </div>
+</section>
+
+<section class="lamp" id="light" aria-labelledby="lightTitle">
+ <div class="lampArt"><img src="assets/edition/rear.webp" loading="lazy" id="desk" alt="Ivory desk sculpture silhouetted against a separate lamp behind its base"></div>
+ <div class="wrap"><div class="lampCopy">
+  <div class="eyebrow">Design studies &nbsp; / &nbsp; Concept renders</div>
+  <h2 id="lightTitle">One shape.<br><em>Three lights.</em></h2>
+  <div class="row swatches" role="group" id="lighting" aria-label="Lighting study">
+  <button aria-pressed="false" title="Amber glow"><i></i>Glow</button><button aria-pressed="false" title="Daylight"><i></i>Daylight</button><button aria-pressed="true" title="Rear light"><i></i>Backlight</button></div>
+  <p id="lightCopy" aria-live="polite">A lamp behind the base brings out the silhouette. It keeps wiring out of the moving joints. This is the direction in the current assembly plan.</p>
+  <button class="under" id="largeScene"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-maximize-2" aria-hidden="true"><path d="M15 3h6v6"></path><path d="m21 3-7 7"></path><path d="m3 21 7-7"></path><path d="M9 21H3v-6"></path></svg> View concept render</button><button class="watch" id="watch"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-play lucide-play-circle" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"></path><circle cx="12" cy="12" r="10"></circle></svg> Watch the motion study</button>
+ </div></div>
+</section>
+<section class="workbench paper" id="object" aria-labelledby="insideTitle">
+ <div class="wrap section">
+  <div class="turn">
+   <div id="orbit" class="orbit"><img id="figure" loading="lazy" src="assets/edition/inside-0.webp" draggable="false" alt="Cutaway of the five sections with the base open"><div class="orbitShadow"></div></div>
+   <div class="spin"><button class="round" id="left" aria-label="Rotate left"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left" aria-hidden="true"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg></button>
+   <div><label for="angle">Drag to rotate</label><input aria-label="Rotate assembly" type="range" min="0" max="35" value="0" id="angle"></div>
+   <button class="round" id="right" aria-label="Rotate right"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button></div>
+  </div>
+  <div class="copy"><div class="eyebrow">Assembly study &nbsp; / &nbsp; 360°</div><h2 id="insideTitle">Inside the <em>bend.</em></h2>
+   <p>Four flexible joints give the stack its curve. Three lines run down through the sections to the base.</p>
+   <div class="layers" id="layers" role="group" aria-label="Assembly layer">
+    <button data-view="case" aria-pressed="false">Outer shell <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button>
+    <button data-view="inside" aria-pressed="true">Open structure <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-minus" aria-hidden="true"><path d="M5 12h14"></path></svg></button>
+    <button data-view="unit" aria-pressed="false">Single section <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button>
+    <button data-view="base" aria-pressed="false">Drive layout <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button>
+   </div>
+   <p class="hint" id="caption" aria-live="polite">With the wraps and base walls removed, you can trace the path through the stack. The lower section stays fixed.</p>
+   <small class="note">From the Trio E4 model. Physical motion is unverified.</small>
+  </div>
+ </div>
+</section>
+<section class="wrap section partners" id="partners">
+ <div><div class="eyebrow">Looking for research partners</div><h2>Let’s test <em>the idea.</em></h2>
+ <p>I’m Dzmitryi Kharlanau. I built the Mac app and I’m looking for people to help test two questions.</p>
+ <a class="pill" href="https://www.linkedin.com/in/dkharlanau/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+ <a class="under" href="research.html">Read the research brief <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div>
+ <div class="questions">
+ <h3>Can you see a lean reliably?</h3><p>If you work in computer vision or ergonomics, I’d like to compare side views at different desks and document when the app loses track.</p>
+ <h3>Does a moving object help?</h3><p>If you design products or study human interaction, let’s compare an on-screen cue, a light and a moving mock-up. Which do people notice and want to keep?</p>
+ </div>
+</section>
+<section class="wrap guideTease section" id="learn">
+ <div><div class="eyebrow">The field guide</div>
+ <h2>From a camera frame <em>to a cue.</em></h2>
+ <p>Explore 18 short notes on computer vision, app design, mechanics and the decisions behind them. Each ends with a problem to solve.</p>
+ <a class="pill" href="guide.html">Explore the guide <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+ </div>
+ <div class="library"><a href="guide.html#reference"><small>Vision</small><span>Seeing a change</span><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+<a href="guide.html#permission"><small>Mac app</small><span>Building a local app</span><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+<a href="guide.html#joints"><small>Mechanics</small><span>Shaping a curve</span><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+<a href="guide.html#signal"><small>Electronics</small><span>From signal to light</span><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+<a href="guide.html#attention"><small>Interaction</small><span>Designing a quiet cue</span><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+<a href="guide.html#handoff"><small>Systems</small><span>When evidence is missing</span><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></div>
+</section>
+<section class="wrap section footStory" id="about">
+ <div><div class="eyebrow">A project by <a href="https://dkharlanau.github.io/">Dzmitryi Kharlanau</a></div>
+ <h2>Why <em>Back in View?</em></h2>
+ <p>It’s easy to lean closer to a screen without noticing. I built Back in View to give me a quiet cue in the moment and help me spot habits that repeat through the day.</p>
+ <a href="guide/attention.html" class="under">Read the design note <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></div>
+ <div class="faq">
+  <details id="status"><summary>Can I try Back in View? <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></summary><p>The Mac app is in private testing. The sculpture is still a design concept. There’s no public download or release date yet.</p>
+   <a class="under" href="#mac">Explore the Mac app <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up" aria-hidden="true"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg></a>
+   <a class="under" href="research.html">Discuss a research collaboration <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></details>
+  <details><summary>Which habits can I track? <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></summary><p>The app tracks forward leans, raised shoulders and how often a hand comes up to your face. The break clock shows time since your last recorded break. You can log water and coffee, run a focus timer or take a guided breathing break.</p></details>
+  <details><summary>What does the camera see? <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></summary><p>The Mac prototype looks for a side profile and compares visible landmarks with your own reference. It can miss a shoulder or mistake a brief reach for a lean. It cannot measure the shape of your spine or diagnose a condition.</p></details>
+  <details><summary>Where does my data go? <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></summary><p>This site plays recordings. It never requests access to your camera. The private Mac app processes frames locally and keeps a local activity journal. It can reopen a previously selected camera. A vision library may send performance metrics. External privacy checks remain open.</p></details>
+  <details><summary>What has actually been built? <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></summary><p>The recordings show the working Mac app under its development name, SPINE. The tracking replay uses a rendered wooden mannequin as input. The app estimates positions from that animation. The demo has no live camera feed. The chart uses a fictional day. The desk scenes are AI-assisted visualizations. The rotating views come from the assembly model. A separate rear lamp is planned. The glowing seams are a styling experiment. Physical movement is still untested.</p></details>
+ </div>
+</section>
+</main>
+<footer class="wrap end"><a class="word" href="#top"><img src="assets/mark.svg" alt="" width="32" height="32">Back in View</a><span>Mac prototype &nbsp; · &nbsp; <a href="research.html">Research brief</a></span><a href="#top">Back to top <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up" aria-hidden="true"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg></a></footer>
+</div>
+<dialog id="viewer" aria-labelledby="viewerTitle"><div class="viewerBar"><span id="viewerTitle">Motion study</span>
+ <button class="round" id="magnify" aria-pressed="false" aria-label="Zoom in"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zoom-in" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" x2="16.65" y1="21" y2="16.65"></line><line x1="11" x2="11" y1="8" y2="14"></line><line x1="8" x2="14" y1="11" y2="11"></line></svg><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zoom-out" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" x2="16.65" y1="21" y2="16.65"></line><line x1="8" x2="14" y1="11" y2="11"></line></svg></button><button class="round" id="close" aria-label="Close viewer"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></div><div class="viewerContent" tabindex="0" aria-label="Media viewer" role="region">
+ <video id="film" controls playsinline loop muted preload="none" aria-label="Silent motion replay"></video><img id="enlarge" src="assets/icon.png" alt="" hidden>
+ </div><div class="viewerBottom"><p id="viewerText"></p><div id="compare" hidden><button class="round" aria-label="Previous pose"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left" aria-hidden="true"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg></button><span id="sampleIndex"></span><button class="round" aria-label="Next pose"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button></div><button id="play" class="under" hidden>Pause</button></div></dialog>
+<script src="poses.js"></script>
+<script src="edition.js"></script>
+
+<script src="navigation.js"></script></body></html>

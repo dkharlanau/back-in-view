@@ -1,0 +1,52 @@
+/* Readable fallback for browsers that disable scripts. */
+button:not(.sample),
+.manual,
+.spin,
+.calculator,
+.finder,
+.liveMetrics,
+.appLabel,
+#filters,
+.swatches,
+.layers,
+.orbitShadow {
+  display: none !important;
+}
+.offline {
+  display: flex;
+  gap: 1em;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+.offline a {
+  text-decoration: underline;
+}
+.cameraStage {
+  padding-bottom: 20px;
+}
+.sample {
+  pointer-events: none;
+}
+.sample svg {
+  display: none;
+}
+@media (max-width: 650px) {
+  .mast {
+    display: block;
+    padding-block: 16px;
+    height: auto;
+  }
+  .mast nav {
+    display: flex;
+    position: static;
+    flex-wrap: wrap;
+    gap: 0 14px;
+    font-size: 14px;
+    padding: 8px 0 0;
+    border: 0;
+  }
+  .mast nav a {
+    min-height: 36px;
+  }
+}

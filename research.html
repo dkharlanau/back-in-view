@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large"><meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#100f10"><meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; font-src 'self' file:; style-src 'self' file:; media-src 'self' file:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Research brief · Back in View</title><meta name="description" content="Two proposed studies on side-view tracking and physical feedback. A brief for potential collaborators in computer vision, ergonomics and interaction design.">
+<link rel="canonical" href="https://dkharlanau.github.io/back-in-view/research.html">
+<meta property="og:site_name" content="Back in View">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dkharlanau.github.io/back-in-view/research.html">
+<meta property="og:title" content="Research brief · Back in View">
+<meta property="og:description" content="Two proposed studies on side-view tracking and physical feedback. A brief for potential collaborators in computer vision, ergonomics and interaction design.">
+<meta property="og:image" content="https://dkharlanau.github.io/back-in-view/assets/share.jpg">
+<meta property="og:image:alt" content="A wooden mannequin leans towards a Mac as five lights in its back change colour. An external side camera follows its posture.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Dzmitryi Kharlanau">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="edition.css">
+
+<link rel="stylesheet" href="research.css">
+<noscript><link rel="stylesheet" href="static.css"></noscript>
+</head><body class="brief"><a href="#main" class="skip">Skip to content</a>
+<div id="top"><header class="wrap mast"><a class="word" href="index.html"><img src="assets/mark.svg" alt="" width="32" height="32">Back in View</a>
+<button class="mobile" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
+<nav aria-label="Main" id="nav">
+<a href="index.html#mac">Mac app</a>
+<a href="index.html#research">Research</a>
+<a href="guide.html">Field guide <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+<a class="mobilePartners" href="#contact">Partner with me <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down-right" aria-hidden="true"><path d="m7 7 10 10"></path><path d="M17 7v10H7"></path></svg></a></nav>
+<a class="outline" href="#contact">Partner with me <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down-right" aria-hidden="true"><path d="m7 7 10 10"></path><path d="M17 7v10H7"></path></svg></a></header>
+<main id="main">
+ <section class="wrap invitation">
+  <div>
+   <div class="kicker">Research brief &nbsp; / &nbsp; Back in View</div>
+   <h1>What makes a <em>useful cue?</em></h1>
+   <p>I’m Dzmitryi Kharlanau. I built a posture and habit tracker for Mac that uses an external side camera. I’d like to test when its feedback is reliable and whether a moving object makes a cue easier to notice.</p>
+   <a class="pill" href="#contact">Work with me <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down" aria-hidden="true"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg></a>
+  </div>
+  <figure>
+   <img src="assets/edition/posture.webp" width="1500" height="997" alt="The wooden figure and the proposed ivory desk sculpture bending in the same direction">
+   <figcaption>Motion study &nbsp; · &nbsp; Simulated hardware</figcaption>
+  </figure>
+ </section>
+ <div class="paper">
+  <section class="wrap study" id="vision">
+   <div><div class="eyebrow">Computer vision &nbsp; / &nbsp; Ergonomics</div>
+    <h2>When does a side view <em>fail?</em></h2></div>
+   <div>
+    <p>The app tracked the mannequin’s head and shoulders but lost its far elbow and near wrist. I’d like to compare where a person and the app disagree about what’s visible.</p>
+    <p><strong>First experiment.</strong> Start with rendered poses. Change one thing at a time, such as the camera height or the arm covering a shoulder. Mark the moments when the app should withhold a reading. Compare those with the readings it actually shows.</p>
+    <a class="under" href="index.html#readout">Inspect the three poses <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+   </div>
+  </section>
+  <div class="wrap strip">
+   <figure><img src="assets/edition/lab0.webp" width="1080" height="608" alt="Mannequin in its starting position"><figcaption>Reference</figcaption></figure>
+   <figure><img src="assets/edition/lab1.webp" width="1080" height="608" alt="Mannequin moving toward the screen"><figcaption>Moving closer</figcaption></figure>
+   <figure><img src="assets/edition/lab2.webp" width="1080" height="608" alt="Mannequin leaning with the red segments visible"><figcaption>Forward lean</figcaption></figure>
+  </div>
+  <section class="wrap study" id="interaction">
+   <div><div class="eyebrow">Interaction &nbsp; / &nbsp; Product design</div>
+    <h2>Is movement <em>worth it?</em></h2></div>
+   <div>
+    <p>A small shape on a Mac can disappear behind a window. A sculpture on the desk may be easier to see, or it may get in the way.</p>
+    <p><strong>First experiment.</strong> Give the same cue three ways during a short desk task. Compare an on-screen shape, a light and a manually tilted model. Vary the order. Ask what people noticed, what they thought it meant and which version they’d keep.</p>
+    <a class="under" href="index.html#object">Rotate the assembly <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+   </div>
+  </section>
+ </div>
+ <section class="wrap study" id="contact">
+  <div><div class="eyebrow">Proposed studies</div><h2>Bring <em>one question.</em></h2></div>
+  <div>
+   <p>Tell me which study interests you and one situation you’d like to test. We can begin with the simulation. Please leave personal footage and health information out of your message.</p>
+   <a class="pill" href="https://www.linkedin.com/in/dkharlanau/" target="_blank" rel="noopener noreferrer">Contact Dzmitryi on LinkedIn <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+   <p class="fine">The app is in private testing. The desk sculpture is a design study. Both experiments are proposals.</p>
+  </div>
+ </section>
+</main>
+<footer class="wrap end"><a class="word" href="index.html"><img src="assets/mark.svg" alt="" width="32" height="32">Back in View</a><span>Mac prototype &nbsp; · &nbsp; <a href="research.html">Research brief</a></span><a href="#top">Back to top <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up" aria-hidden="true"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg></a></footer></div>
+
+<script src="navigation.js"></script></body></html>
