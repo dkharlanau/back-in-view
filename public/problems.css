@@ -1,0 +1,172 @@
+/* The coordinates of the five labelled parts follow the original 1500 × 1219 desk render. */
+.deskLead,.catalogueEnd {display:grid;grid-template-columns:minmax(0,41fr) minmax(0,55fr);align-items:center;gap:4%}
+.deskLead {padding-block:clamp(33px,4.2vw,88px) clamp(51px,5.3vw,100px)}
+.catalogue main em {font:italic 1.095em/1.04 Georgia,'Times New Roman',serif;letter-spacing:-.05em}
+.deskLead h1 {font:560 clamp(64px,7.3vw,122px)/1 var(--serif);letter-spacing:-.064em;word-spacing:.075em;margin:24px 0 0 -.055em}
+.deskLead h1 em {display:block;word-spacing:.015em}
+.deskLead p,.catalogueEnd p {font-size:clamp(17px,1.3vw,23px);letter-spacing:-.015em;line-height:1.56;max-width:36ch;margin:24px 0 32px}
+.deskMap {position:relative;isolation:isolate;container-type:inline-size;aspect-ratio:740/601;width:100%;background:radial-gradient(ellipse closest-side at 47% 47%,#c56c312b,transparent)}
+.deskMap img,.deskMap>svg {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.deskMap img {mix-blend-mode:lighten;mask-image:linear-gradient(#000 74%,transparent 99%)}
+.deskMap>svg {color:#ffbc79}
+.connector path {fill:none;stroke:#ffcf93;stroke-width:1.3;stroke-dasharray:4 5}
+.connector circle {fill:#ffdcaa;stroke:#4f2f18;stroke-width:1.6;filter:drop-shadow(0 0 5px #ff9945)}
+.pin {position:absolute;background:#1f1b19ed;border:1px solid #fdb36c80;color:#ffdfbc;border-radius:30px;display:flex;align-items:center;justify-content:center;gap:.55em;padding:.63em .96em;font:480 clamp(12px,2.22cqw,19px)/1.3 var(--font);white-space:nowrap;letter-spacing:-.018em}
+.pin svg.lucide {width:1em;height:1em;color:var(--copper)}
+.pin:is(:hover,:focus-visible) {background:var(--copper);border-color:var(--copper);color:#150d06}
+.pin:is(:hover,:focus-visible) svg {color:inherit}
+.pin-camera-off {bottom:79%;left:1%}
+.pin-raised-shoulder {top:55.2%;right:74%}
+.pin-small-text {left:76%;bottom:78%;transform:translateX(-50%)}
+.pin-cup {top:80.3%;right:3%}
+.pin-missed-breaks {top:89%;left:2%}
+.deskMap figcaption {position:absolute;top:102%;left:0;right:0;font:11px/1.4 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);text-align:center}
+@media(prefers-reduced-motion:no-preference){
+  .connector path {animation:drawLink 1.2s cubic-bezier(.21,.67,.34,1) 1}
+  .pin {animation:pinIn .7s ease-out backwards}
+  .pin:nth-of-type(2){animation-delay:.12s}
+  .pin:nth-of-type(3){animation-delay:.22s}
+  .pin:nth-of-type(4){animation-delay:.32s}
+  .pin:nth-of-type(5){animation-delay:.42s}
+  .issue[open] .explain {animation:pinIn .24s ease}
+  .issueToggle svg {transition:transform .28s}
+  @keyframes drawLink {from{stroke-dashoffset:55;opacity:.1}to{stroke-dashoffset:0;opacity:1}}
+  @keyframes pinIn {from{opacity:.2;translate:0 7px}to{opacity:1;translate:0 0}}
+}
+.catalogue .indexGrid {display:grid;grid-template-columns:minmax(0,25fr) minmax(0,67fr);align-items:start;gap:8%;padding:clamp(66px,7.3vw,126px) 0}
+.findProblem {position:sticky;top:34px}
+.findProblem label,.indexIntro h2,#nothingFound h2 {display:block;font:560 clamp(25px,2.24vw,39px)/1.14 var(--serif);letter-spacing:-.048em}
+.indexIntro {padding-bottom:10px}
+.indexIntro p,.indexNote,#nothingFound p {font-size:clamp(16px,1.25vw,22px);line-height:1.56;max-width:65ch;margin-top:14px;letter-spacing:-.01em}
+.queryBox {display:flex;gap:11px;align-items:center;margin:23px 0 26px;border:1px solid #a29b91;border-radius:9px;padding-inline:14px;background:#fffaf250}
+.queryBox input {outline:0;border:0;padding:12px 0;width:100%;min-width:0;background:transparent;line-height:1.4;font-size:16px}
+.queryBox input::placeholder {color:var(--muted);opacity:1}
+.queryBox:focus-within {outline:2px solid var(--accent);outline-offset:3px}
+.queryBox svg {width:17px;color:var(--muted)}
+#topics button,.statusLine {display:flex;justify-content:space-between;align-items:center;gap:10px}
+#topics button {min-height:49px;width:100%;text-align:left;font-size:clamp(15px,1.15vw,20px);padding-block:12px;border-bottom:1px solid var(--edge)}
+#topics button span,.statusLine {font:13px/1.4 var(--mono);color:var(--muted)}
+#topics button[aria-pressed=true],#topics button[aria-pressed=true] span,#topics button:hover {color:var(--accent)}
+#topics button[aria-pressed=true] {font-weight:650;border-color:currentColor}
+.statusLine {min-height:42px;margin-top:10px;font-size:12px;letter-spacing:.01em}
+#resetList {text-decoration:underline;text-underline-offset:4px;color:var(--accent);padding:11px 0}
+.problemGroup {margin-top:50px}
+.problemGroup h2 {font:530 13px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.09em;color:var(--accent);border-bottom:1px solid #987c67;padding-bottom:13px}
+.indexGrid.filtered .indexIntro {display:none}
+.indexGrid.filtered .problemGroup {margin-top:0}
+.indexGrid.filtered .problemGroup:not([hidden]) ~ .problemGroup {margin-top:50px}
+.issue {border-bottom:1px solid var(--edge);scroll-margin-block:24px}
+.issue summary {display:grid;border:0;align-items:center;grid-template-columns:44px minmax(0,1fr) 38px;gap:5px;list-style:none;cursor:pointer;min-height:104px;padding-block:25px}
+.issue summary::-webkit-details-marker {display:none}
+.issue .serial {align-self:start;padding-top:.3em;font:13px/1.3 var(--mono);color:var(--muted)}
+.question>span {display:block;font:560 clamp(21px,1.95vw,34px)/1.2 var(--serif);letter-spacing:-.041em;word-spacing:.03em;text-wrap:pretty}
+.question small {display:block;font:400 clamp(14px,1.02vw,17px)/1.46 var(--font);color:var(--muted);margin-top:7px}
+.issueToggle {display:grid;place-items:center;height:36px;width:36px;border:1px solid var(--edge);border-radius:50%;color:var(--accent)}
+.issue summary:hover .issueToggle,.issue[open] .issueToggle {background:#25201c;color:var(--paper);border-color:#25201c}
+.issue[open] .issueToggle svg {transform:rotate(45deg)}
+.issue[open] .question>span,.issue summary:hover .question>span,.issue[open] .serial {color:var(--accent)}
+.explain {padding:7px 0 28px 49px;border-top:0}
+.answerGrid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 6%}
+.answerGrid h3 {font:600 clamp(16px,1.16vw,20px)/1.35 var(--font);letter-spacing:-.022em}
+.answerGrid p {margin-bottom:0;font-size:clamp(15px,1.1vw,19px);line-height:1.53;margin-top:6px;letter-spacing:-.01em}
+.citeLine,.problemLinks,.problemMeta {display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px}
+:is(.citeLine,.problemLinks,.problemMeta) a {display:inline-flex;align-items:center;gap:5px;font-size:14px;text-decoration:underline;text-decoration-color:#a54a197d;min-height:38px;color:var(--accent)}
+:is(.citeLine,.problemLinks,.problemMeta) a:hover {color:var(--text)}
+:is(.citeLine,.problemLinks,.problemMeta) svg {width:15px;height:15px}
+.citeLine {margin-top:11px}
+.problemLinks {margin-top:17px}
+.problemLinks a:first-child {font-weight:580}
+.problemMeta {border-top:1px dashed var(--edge);margin-top:15px;padding-top:12px;justify-content:space-between;font:12px/1.4 var(--mono);color:var(--muted)}
+.problemMeta a {font:inherit;color:inherit;text-decoration:none}
+.indexNote {margin-top:46px;font-size:15px}
+.catalogueEnd {padding-block:clamp(66px,8vw,138px);grid-template-columns:1fr 1fr;gap:8%}
+.catalogueEnd p {margin-top:0;max-width:45ch}
+.catalogueEnd h2 {font-size:clamp(40px,4.48vw,74px);margin-top:20px}
+@media(max-height:550px){.findProblem {position:static}}
+@media(max-width:1050px){
+ .deskLead h1 {font-size:7.1vw}
+ .deskLead .kicker {font-size:10px;letter-spacing:.07em}
+ .catalogue .indexGrid {gap:5%;grid-template-columns:minmax(0,26fr) minmax(0,69fr)}
+ .issue summary {grid-template-columns:31px minmax(0,1fr) 38px}
+ .explain {padding-left:36px}
+ .pin {padding:.54em .68em}
+}
+@media(max-width:820px){
+ .deskLead,.catalogueEnd,.catalogue .indexGrid {grid-template-columns:1fr;gap:33px}
+ .deskLead {padding-block:49px 63px;gap:0}
+ .deskLead .kicker,.catalogueEnd .eyebrow {justify-content:flex-start;font-size:11px}
+ .deskLead p {max-width:46ch;margin-block:19px 22px}
+ .deskLead h1 {font-size:9vw;margin-top:17px}
+ .deskLead h1 em {display:inline}
+ .deskMap {max-width:510px;margin:10px auto 0}
+ .pin {font-size:clamp(12px,2.8cqw,15px);padding:.67em .73em}
+ .findProblem {position:static}
+ .catalogue .indexGrid {padding-block:52px}
+ .queryBox {margin:18px 0}
+ #topics {display:flex;flex-wrap:wrap;gap:7px}
+ #topics button {min-height:41px;border:1px solid var(--edge);padding:9px 14px;border-radius:40px;width:auto;font-size:14px}
+ #topics button[aria-pressed=true] {background:#28201a;color:var(--paper);border-color:transparent;font-weight:500}
+ #topics button span {display:none}
+ .statusLine {margin-top:6px}
+ .indexGrid {gap:22px}
+ .problemGroup {margin-top:36px}
+ .catalogueEnd {gap:21px}
+}
+@media(max-width:600px){
+ .deskLead h1 {font-size:clamp(48px,12.3vw,66px)}
+ .deskLead h1 em {display:block}
+ .deskLead {padding-top:34px}
+ .deskLead p {font-size:16px}
+ .deskLead .pill {font-size:15px;min-height:47px}
+ .deskMap {width:106%;margin:15px -3% 0}
+ .pin {font-size:clamp(10px,3.18cqw,15px);padding:.56em .72em;min-height:33px;gap:4px}
+ .pin::before {content:"";position:absolute;inset:-6px 0}
+ .pin-raised-shoulder {right:auto;left:1%;top:55.6%}
+ .pin-camera-off {bottom:77%}
+ .pin-missed-breaks {top:87%;left:1%}
+ .pin-cup {right:0}
+ .deskMap figcaption {font-size:10px}
+ .catalogue .indexGrid {padding-top:38px;gap:17px}
+ #topics button {font-size:13px;padding-inline:12px}
+ .issue summary {padding-block:21px;grid-template-columns:23px minmax(0,1fr) 30px;gap:5px}
+ .issue .serial {font-size:11px;padding-top:5px}
+ .issueToggle {width:30px;height:30px}
+ .issueToggle svg {width:16px}
+ .question>span {font-size:20px}
+ .question small {font-size:13px}
+ .answerGrid {grid-template-columns:1fr;gap:18px}
+ .explain {padding-left:28px;padding-bottom:20px}
+ .problemMeta {gap:6px 10px}
+ .problemLinks {gap:0 12px}
+ .problemLinks a,.citeLine a {font-size:13px}
+ .indexNote {margin-top:35px}
+}
+@media(max-width:360px) {
+ .issue summary {grid-template-columns:minmax(0,1fr) 30px}
+ .issue .serial {display:none}
+ .explain {padding-left:0}
+ .pin svg.lucide {display:none}
+}
+.deskExample {display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;margin-top:24px;background:#e7dfd2;padding:20px;border-radius:12px}
+.deskExample label,.deskExample h4 {display:block;font:590 15px/1.36 var(--font);letter-spacing:-.02em;margin:0}
+.deskExample .zoomControl {display:flex;gap:12px;align-items:center;margin-top:6px}
+.deskExample input[type=range] {width:100%;min-width:60px;cursor:ew-resize;--edge:#70573b44}
+.deskExample output {font:13px var(--mono);color:#883c18;white-space:nowrap}
+#lineSample {font:14px/1.24 var(--font);overflow-wrap:anywhere;letter-spacing:-.015em}
+.cameraOptions {display:flex;align-items:center;gap:4px;margin-top:11px}
+.cameraOptions button {padding:7px 12px;border:1px solid #48352560;border-radius:30px;font:14px/1.3 var(--font)}
+.cameraOptions button[aria-pressed=true] {color:var(--paper);background:var(--text)}
+.simStatus span {font:12px var(--mono);color:#784229}
+.simStatus strong {display:block;margin-top:6px;font:520 16px/1.35 var(--font)}
+@media(max-width:1010px){
+ .deskExample {padding:18px;grid-template-columns:minmax(0,1fr);gap:17px}
+ #lineSample {min-height:2.55rem}
+}
+@media(max-width:390px) {
+ .cameraOptions button {font-size:13px;padding-inline:11px}
+}
+.problemMeta a:first-of-type {margin-left:auto}
+@media(max-width:600px){
+ .problemMeta span {flex:1 0 100%}
+ .problemMeta a:first-of-type {margin-left:0}
+}

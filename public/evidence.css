@@ -1,0 +1,138 @@
+/* Research library and the seven notes. */
+.reportPath,.plateMeta,.projection,.lensControl div,.ticks {
+  display:flex;align-items:center;justify-content:space-between;gap:1em
+}
+.reportPath,.plateMeta,.ticks,.lensControl button,.projection,.readerChart p{
+  font: 12px/1.5 var(--mono); color:var(--muted)
+}
+.reportPath{padding:24px 0 0}
+.reportPath a {display:flex;align-items:center;gap:9px;min-height:36px;color:var(--copper)}
+.reportPath a:hover,.reportBlock p a:hover,.reportPair p a:hover,.shelfList a:hover span {color:var(--accent)}
+.reportHero,.reportPair,.fieldRows article {
+  display:grid;grid-template-columns:minmax(0,43fr) minmax(0,51fr);gap:6%
+}
+.reportHero{align-items:center;padding-block:clamp(54px,6vw,120px) clamp(84px,8vw,145px)}
+.reportHero h1{font-size:clamp(57px,6vw,114px);text-wrap:balance;max-width:13ch;line-height:1.02}
+.reportHero h1 em,.reportPair h2 em,.invitation h1 em,.shelf h2 em,.study h2 em{font:italic 400 1.07em/1.06 Georgia,"Times New Roman",serif;letter-spacing:-.052em;word-spacing:.03em}
+.reportHero h1 em{display:block;white-space:normal;padding-right:0}
+@media (min-width:821px) {
+ .reportHero:has(.readerChart) h1{font-size:clamp(42px,5.15vw,88px)}
+}
+.reportHero .kicker,.invitation .kicker{justify-content:flex-start}
+.reportHero .kicker{margin-block:0 22px}
+.reportHero .keep{white-space:nowrap}
+.evidence .eyebrow,.shelf .eyebrow{margin-bottom:22px}
+.reportHero p,.reportPair p,.fieldRows p,.variants p {font-size:clamp(17px,1.28vw,22px);line-height:1.6;max-width:57ch}
+.reportHero p{margin-top:1.4em;max-width:41ch}
+.reportHero img,.variants img{width:100%;height:auto;border-radius:6px}
+.reviewStill img{max-height:58vh;object-fit:contain}
+.reportHero figcaption{margin-top:16px;line-height:1.5;text-align:left;max-width:66ch}
+.evidence .under{height:auto;text-align:left;min-height:44px;padding-block:7px;line-height:1.4}
+.reportBlock,.nextStep,.shelf{padding-block:clamp(68px,7.4vw,132px)}
+.reportPair h2,.shelf h2 {font-size:clamp(46px,4.7vw,83px);line-height:1.02}
+.reportPair h2{max-width:13ch}
+.reportPair p+p,.fieldRows p+p{margin-top:1.05em}
+.reportPair p a,.fieldRows p a{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px}
+.reportPair strong,.fieldRows strong {font-weight:600;color:var(--text)}
+.evidence h3 {font-size:clamp(30px,2.76vw,49px);line-height:1.09;letter-spacing:-.038em;margin:0 0 .5em}
+.fieldRows,.variants,.shelfList{margin-top:clamp(42px,5vw,85px)}
+.fieldRows article,.shelfList a,.nextStep,.shelf,.variants {border-top:1px solid var(--edge)}
+.fieldRows article{padding-block:clamp(35px,3.5vw,76px)}
+.fieldRows article:last-child{padding-bottom:0}
+.fieldRows .eyebrow{align-self:start;margin-top:7px}
+.fieldRows .pill,.reportPair .under+.under{margin-top:22px}
+.shelfList a{display:grid;grid-template-columns:30px minmax(0,42fr) minmax(0,54fr) 24px;gap:2.3%;align-items:center;padding-block:28px}
+.shelfList small,.plateMeta span,.plateMeta output,.projection output,.shelfList svg{color:var(--accent);font-family:var(--mono)}
+.shelfList span{font:clamp(27px,2.35vw,42px)/1.15 var(--serif);letter-spacing:-.035em}
+.shelfList a svg{transition:transform .25s}
+.shelfList a:hover svg{transform:translate(3px,-3px)}
+.variants{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3%;padding-top:40px}
+.variants img {aspect-ratio:1.54;object-fit:cover;background:#181514;margin-bottom:1.5em}
+.variants article:last-child img {object-fit:contain}
+.variants p{font-size:clamp(16px,1.15vw,20px)}
+.goalChooser label{font-size:14px;color:var(--muted)}
+.goalChooser select{display:block;margin:10px 0 32px;width:100%;border:1px solid var(--accent);background:transparent;border-radius:7px;font-size:17px;padding:15px}
+.goalChooser div+div {margin-top:26px}
+.protocol {border-block:1px solid var(--edge);margin-top:38px}
+.protocol summary {display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:67px;font-size:clamp(17px,1.33vw,22px)}
+.protocol summary::-webkit-details-marker {display:none}
+.protocol summary svg {color:var(--accent)}
+.protocol[open] summary svg {transform:rotate(45deg)}
+.protocol div{display:grid;grid-template-columns:repeat(3,1fr);gap:3%}
+.protocol p {font-size:16px;line-height:1.6;padding:8px 0 32px}
+.readerChart,.cameraRule {background:linear-gradient(135deg,#29241f,#191615);border:1px solid #ffffff28;border-radius:16px;padding:clamp(20px,2.2vw,42px)}
+.plateMeta {letter-spacing:.07em;text-transform:uppercase}
+.cameraRule svg {display:block;width:100%;height:auto;margin:15px auto 0}
+.cameraRule figcaption,.readerChart .chartPane p{max-width:none;margin:18px 0 0;font-size:13px;line-height:1.55}
+.lensControl label {font-size:14px}
+.lensControl input {display:block;width:100%;height:28px;accent-color:var(--copper);margin:0}
+.lensControl button {min-height:33px}
+.lensControl button:hover {color:var(--accent)}
+.projection {margin-top:13px;border-top:1px solid var(--edge);padding-top:18px;font-size:14px;flex-wrap:wrap}
+.projection meter {flex:auto;min-width:40px;width:30%;height:13px;appearance:none;background:#443830;border:0;border-radius:3px}
+.projection meter::-webkit-meter-bar {background:#443830;border:0;height:12px}
+.projection meter::-webkit-meter-optimum-value {background:var(--accent)}
+.projection meter::-moz-meter-bar {background:var(--accent)}
+.metricButtons{display:flex;flex-wrap:wrap;gap:6px;margin-block:25px}
+.metricButtons button{padding:10px 13px;font-size:14px;border-radius:25px;border:1px solid var(--edge)}
+.metricButtons button[aria-pressed=true]{background:var(--copper);color:#181514}
+.metricButtons button:hover{border-color:var(--copper)}
+.trialLine{display:grid;grid-template-columns:1fr auto;gap:6px;margin-top:14px;align-items:center;font-size:16px}
+.trialLine b{color:var(--copper);font:500 15px/1.45 var(--mono)}
+.trialLine svg{display:block;width:100%;height:16px;grid-column:1/-1;color:var(--copper)}
+.chartPane:not([hidden]) svg rect {animation:unfold .43s ease-out}
+@keyframes unfold{from {transform:scaleX(0)}}
+.srMetric{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%)}
+.wideData {overflow-x:auto;margin-block:clamp(40px,4.6vw,70px);padding:0 0 9px}
+.wideData table {width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:clamp(14px,1.1vw,19px)}
+.wideData caption {text-align:left;padding-bottom:16px;white-space:normal;color:var(--accent);font:14px/1.5 var(--mono)}
+.wideData td,.wideData th {text-align:right;padding:13px 12px;border-bottom:1px solid var(--edge)}
+.wideData th[scope=row],.wideData tr th:first-child {text-align:left;padding-left:0;font-weight:500;position:sticky;left:0;background:var(--bg)}
+.paper .wideData tr th:first-child {background:var(--paper)}
+.wideData thead th{font-weight:500;color:var(--muted)}
+.wideData tbody tr:hover td{background:#cf813922}
+.wideData:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.measureNote{max-width:82ch}
+@media (max-width:1000px){
+  .metricButtons {display:grid;grid-template-columns:1fr 1fr}
+  .metricButtons button{padding-inline:5px}
+  .protocol div{grid-template-columns:1fr;gap:0}
+  .shelfList a {grid-template-columns:26px 1fr 24px;gap:9px 16px}
+  .shelfList p {grid-column:2}
+  .shelfList a svg{grid-column:3;grid-row:1}
+}
+@media (max-width:820px){
+  .reportHero,.reportPair,.fieldRows article,.variants {grid-template-columns:100%;gap:28px}
+  .reportHero{padding-block:36px 54px;gap:40px}
+  .reportHero h1{font-size:clamp(36px,11.4vw,80px);max-width:14ch}
+  .reportHero figure{width:100%;max-width:565px}
+  .plateMeta {font-size:11px}
+  .reportHero .kicker,.evidence .eyebrow,.shelf .eyebrow{margin-bottom:14px}
+  .reportPair h2,.shelf h2 {font-size:clamp(39px,9.5vw,65px)}
+  .fieldRows article {gap:6px}
+  .variants{gap:40px}
+  .variants img{max-height:300px}
+  .reportPath span{display:none}
+  .wideData tr th:first-child {box-shadow:1px 0 var(--edge);padding-right:10px}
+  .goalChooser select {font-size:16px;padding-inline:7px}
+  .shelfList a {gap:10px 8px}
+  .shelfList p {font-size:16px}
+  .reportBlock, .nextStep, .shelf {padding-block:52px}
+}
+@media (max-width:450px) {
+ .readerChart,.cameraRule {padding:16px}
+ .trialLine,.trialLine b {font-size:14px}
+ .plateMeta {font-size:10px;gap:8px}
+ .projection {font-size:12px;gap:7px}
+ .reportPath {padding-top:12px}
+}
+@media (prefers-reduced-motion:reduce) {
+  .chartPane:not([hidden]) svg rect {animation:none}
+  .shelfList a:hover svg {transform:none}
+}
+@media print {
+  .reportPath,.metricButtons,.lensControl{display:none}
+  .reportHero,.reportBlock,.nextStep{padding-block:20px}
+  .wideData table{font-size:9px}
+  .wideData td,.wideData th{padding:6px 3px}
+}

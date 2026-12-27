@@ -1,0 +1,128 @@
+{
+  "name": "Plavnomera",
+  "creator": "Metalhatscats",
+  "reviewed": "2026-12-27",
+  "description": "A private posture and habit tracker for Mac. An external side webcam lets the app compare a visible profile with a personal reference and offer a quiet cue during desk work.",
+  "availability": "Private prototype. No public download or release date. The physical desk device is a design study.",
+  "scope": "Personal feedback. No clinical validation, pain prevention claims or employee assessments.",
+  "camera": "Use a separate webcam at shoulder height for the side view. Timers, breathing and manual entries work with capture off.",
+  "habits": "A personal habit suggestion needs confirmation to add an entry. Demonstration selects an existing rule.",
+  "privacy": "The site never requests video. The Mac prototype processes frames locally and keeps a personal journal. Hidden preview keeps capture active. Independent network verification is open.",
+  "softwareVersion": "1.2.0",
+  "buildNumber": 11,
+  "versions": "The December 2026 replay shows SPINE 1.0 build 9 with rendered input. The current private build is Plavnomera 1.2.0, build 11. It adds weekly detail and a way to hide video while tracking continues.",
+  "benchmark": {
+    "date": "2026-12-23",
+    "summary": "At one desk, none of the four pose engines met the target for both wrists. Right-wrist matches peaked at 2% across twelve 10-second windows. This measures signal availability in that setup. Gesture accuracy remains unknown."
+  },
+  "links": [
+    {
+      "title": "Privacy Policy",
+      "url": "https://plavnomera.com/privacy.html"
+    },
+    {
+      "title": "Cookie and Storage Notice",
+      "url": "https://plavnomera.com/cookies.html"
+    },
+    {
+      "title": "Terms of Use",
+      "url": "https://plavnomera.com/terms.html"
+    },
+    {
+      "title": "Trademark Guidelines",
+      "url": "https://plavnomera.com/trademarks.html"
+    },
+    {
+      "title": "Copyright and Licenses",
+      "url": "https://plavnomera.com/copyright.html"
+    },
+    {
+      "title": "Mac app and recorded demo",
+      "url": "https://plavnomera.com/"
+    },
+    {
+      "title": "Mac desk setup checker",
+      "url": "https://plavnomera.com/tools.html"
+    },
+    {
+      "title": "Desk habit analyzer",
+      "url": "https://plavnomera.com/desk-habit-analyzer.html"
+    },
+    {
+      "title": "Compatibility and private testing",
+      "url": "https://plavnomera.com/access.html"
+    },
+    {
+      "title": "External webcam setup",
+      "url": "https://plavnomera.com/guide/external-webcam.html"
+    },
+    {
+      "title": "Posture reminders on Mac",
+      "url": "https://plavnomera.com/guide/posture-reminders.html"
+    },
+    {
+      "title": "Hand near face prompts",
+      "url": "https://plavnomera.com/guide/face-touch.html"
+    },
+    {
+      "title": "Two screens and code",
+      "url": "https://plavnomera.com/guide/coding.html"
+    },
+    {
+      "title": "Webcam or AirPods?",
+      "url": "https://plavnomera.com/guide/webcam-vs-airpods.html"
+    },
+    {
+      "title": "Desk problems and practical adjustments",
+      "url": "https://plavnomera.com/problems.html"
+    },
+    {
+      "title": "Research and proposed studies",
+      "url": "https://plavnomera.com/research.html"
+    },
+    {
+      "title": "Why an external webcam?",
+      "url": "https://plavnomera.com/why-side-camera.html"
+    },
+    {
+      "title": "How the AI works",
+      "url": "https://plavnomera.com/ai-method.html"
+    },
+    {
+      "title": "Camera benchmarks",
+      "url": "https://plavnomera.com/benchmarks.html"
+    },
+    {
+      "title": "Desk reviews",
+      "url": "https://plavnomera.com/reviews.html"
+    },
+    {
+      "title": "What the studies say",
+      "url": "https://plavnomera.com/reading.html"
+    },
+    {
+      "title": "Device notebook",
+      "url": "https://plavnomera.com/device-lab.html"
+    },
+    {
+      "title": "Credits and rights",
+      "url": "https://plavnomera.com/rights.html"
+    },
+    {
+      "title": "Camera data and privacy",
+      "url": "https://plavnomera.com/guide/records.html"
+    },
+    {
+      "title": "Health AI partnerships and contact",
+      "url": "https://plavnomera.com/health-ai.html"
+    },
+    {
+      "title": "Twelve live camera windows (CSV)",
+      "url": "https://plavnomera.com/assets/side-camera-2026-12-23.csv"
+    },
+    {
+      "title": "Project facts (JSON)",
+      "url": "https://plavnomera.com/plavnomera.json"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+# Plavnomera
+
+> A private posture and habit tracker for Mac. An external side webcam lets the app compare a visible profile with a personal reference and offer a quiet cue during desk work.
+
+By Metalhatscats · Reviewed 2026-12-27
+
+Private prototype. No public download or release date. The physical desk device is a design study.
+Personal feedback. No clinical validation, pain prevention claims or employee assessments.
+The December 2026 replay shows SPINE 1.0 build 9 with rendered input. The current private build is Plavnomera 1.2.0, build 11. It adds weekly detail and a way to hide video while tracking continues.
+
+Use a separate webcam at shoulder height for the side view. Timers, breathing and manual entries work with capture off.
+A personal habit suggestion needs confirmation to add an entry. Demonstration selects an existing rule.
+The site never requests video. The Mac prototype processes frames locally and keeps a personal journal. Hidden preview keeps capture active. Independent network verification is open.
+
+## Evidence
+
+2026-12-23 · At one desk, none of the four pose engines met the target for both wrists. Right-wrist matches peaked at 2% across twelve 10-second windows. This measures signal availability in that setup. Gesture accuracy remains unknown.
+
+## Pages and data
+
+- [Privacy Policy](https://plavnomera.com/privacy.html)
+- [Cookie and Storage Notice](https://plavnomera.com/cookies.html)
+- [Terms of Use](https://plavnomera.com/terms.html)
+- [Trademark Guidelines](https://plavnomera.com/trademarks.html)
+- [Copyright and Licenses](https://plavnomera.com/copyright.html)
+- [Mac app and recorded demo](https://plavnomera.com/)
+- [Mac desk setup checker](https://plavnomera.com/tools.html)
+- [Desk habit analyzer](https://plavnomera.com/desk-habit-analyzer.html)
+- [Compatibility and private testing](https://plavnomera.com/access.html)
+- [External webcam setup](https://plavnomera.com/guide/external-webcam.html)
+- [Posture reminders on Mac](https://plavnomera.com/guide/posture-reminders.html)
+- [Hand near face prompts](https://plavnomera.com/guide/face-touch.html)
+- [Two screens and code](https://plavnomera.com/guide/coding.html)
+- [Webcam or AirPods?](https://plavnomera.com/guide/webcam-vs-airpods.html)
+- [Desk problems and practical adjustments](https://plavnomera.com/problems.html)
+- [Research and proposed studies](https://plavnomera.com/research.html)
+- [Why an external webcam?](https://plavnomera.com/why-side-camera.html)
+- [How the AI works](https://plavnomera.com/ai-method.html)
+- [Camera benchmarks](https://plavnomera.com/benchmarks.html)
+- [Desk reviews](https://plavnomera.com/reviews.html)
+- [What the studies say](https://plavnomera.com/reading.html)
+- [Device notebook](https://plavnomera.com/device-lab.html)
+- [Credits and rights](https://plavnomera.com/rights.html)
+- [Camera data and privacy](https://plavnomera.com/guide/records.html)
+- [Health AI partnerships and contact](https://plavnomera.com/health-ai.html)
+- [Twelve live camera windows (CSV)](https://plavnomera.com/assets/side-camera-2026-12-23.csv)
+- [Project facts (JSON)](https://plavnomera.com/plavnomera.json)
