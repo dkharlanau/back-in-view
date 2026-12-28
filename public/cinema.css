@@ -137,7 +137,7 @@
   letter-spacing:-.025em;white-space:nowrap;padding:.68em .98em .68em .83em;
   box-shadow:0 0 40px #ff492223;backdrop-filter:blur(9px);pointer-events:none;
 }
-.prompt img {width:1.1em;height:1.1em}
+.prompt img {width:auto;height:1.2em;flex:none}
 #setup[data-far=true] .prompt {opacity:1;transform:translate(-50%,0)}
 @media(prefers-reduced-motion:no-preference){
  .prompt {transition:opacity .22s,transform .35s cubic-bezier(.23,1,.32,1)}

@@ -1,0 +1,17 @@
+{
+  "name": "Plavnomera",
+  "short_name": "Plavnomera",
+  "description": "Desk tools, side camera guides and research from Metalhatscats.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#100f10",
+  "theme_color": "#100f10",
+  "icons": [
+    {"src": "assets/plavnomera-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "assets/plavnomera-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "assets/plavnomera-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

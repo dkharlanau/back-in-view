@@ -1,5 +1,5 @@
 /* Readable fallback for browsers that disable scripts. */
-button:not(.sample),
+button,
 .manual,
 .spin,
 .calculator,
@@ -25,11 +25,8 @@ button:not(.sample),
 .cameraStage {
   padding-bottom: 20px;
 }
-.sample {
-  pointer-events: none;
-}
-.sample svg {
-  display: none;
+.sample span {
+  text-decoration: underline;
 }
 @media (max-width: 650px) {
   .mast {

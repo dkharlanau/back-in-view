@@ -5,9 +5,36 @@
   const panel = document.querySelector('.demoPanel')
   const status = id('resultDemo')
 
+  // Both proposed timelines and both contact drafts are readable without scripts.
+  function group(control,content,attr,field){
+    const choices=Array.from(document.querySelectorAll(control))
+    const values=Array.from(document.querySelectorAll(content))
+    function pick(value){
+      if(!choices.some(b=>b.dataset[attr]===value))return
+      for(const b of choices)b.setAttribute('aria-pressed',String(b.dataset[attr]===value))
+      for(const el of values)el.hidden=el.dataset[field]!==value
+      id('copyStatus').textContent=''
+    }
+    for(const b of choices)b.addEventListener('click',()=>pick(b.dataset[attr]))
+    const first=choices.find(b=>b.getAttribute('aria-pressed')==='true')
+    if(first){pick(first.dataset[attr]);first.parentElement.hidden=false}
+    return pick
+  }
+  if(id('takeResult')){
+    group('[data-case]','[data-scene]','case','scene')
+    const choose=group('[data-choice]','[data-intro-text]','choice','introText')
+    id('copyNote').hidden=false
+    const sync=()=>{if(/^#(health-ai|microphones)$/.test(location.hash))choose(location.hash.slice(1))}
+    sync()
+    window.addEventListener('hashchange',sync)
+    for(const link of document.querySelectorAll('[data-intro]')){
+      link.addEventListener('click',()=>choose(link.dataset.intro))
+    }
+  }
+
   // A visitor can copy an example. The site never sends or stores a message.
   id('copyNote').addEventListener('click', async () => {
-    const draft = id('draft')
+    const draft = document.querySelector('[data-intro-text]:not([hidden])') || id('draft')
     const hint = id('copyStatus')
     try {
       await navigator.clipboard.writeText(draft.textContent)

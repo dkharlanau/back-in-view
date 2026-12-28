@@ -338,9 +338,9 @@ function comparePose(index) {
   activeSample = (index + samples.length) % samples.length
   const btn = samples[activeSample]
   const label = btn.querySelector('span').textContent.trim()
-  const caption = 'SPINE 1.0 · 3D mannequin · ' + btn.querySelector('small').innerText
-  const image = edition + 'sample' + activeSample + '.webp'
-  const description = 'Mac app tracking the wooden figure. ' + label + '. ' + caption
+  const caption = 'SPINE 1.0 · Build 9 · ' + btn.querySelector('small').innerText
+  const image = btn.getAttribute('href')
+  const description = 'Mac app replay. ' + btn.querySelector('img').alt
   if (!popup.open) openPreview(label + ' · Mac app', caption, image, description)
   else {
     el('viewerTitle').textContent = label + ' · Mac app'
@@ -351,7 +351,17 @@ function comparePose(index) {
   el('compare').hidden = false
   el('sampleIndex').textContent = activeSample + 1 + ' / ' + samples.length
 }
-samples.forEach((btn, i) => (btn.onclick = () => comparePose(i)))
+// Keep the original image link usable offline, with scripts off and in a new tab.
+samples.forEach((link, i) => {
+  if (typeof popup.showModal !== 'function') return
+  link.setAttribute('aria-haspopup', 'dialog')
+  link.setAttribute('aria-controls', 'viewer')
+  link.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+    event.preventDefault()
+    comparePose(i)
+  })
+})
 const [prevPose, nextPose] = el('compare').querySelectorAll('button')
 prevPose.onclick = () => comparePose(activeSample - 1)
 nextPose.onclick = () => comparePose(activeSample + 1)

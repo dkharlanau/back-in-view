@@ -1,0 +1,6 @@
+engine,matched,profile_mismatch,elbow_mismatch,both_profiles,elbow_mismatch_with_both_profiles,original_only,reflection_only
+MediaPipe Full,48,0,10,48,10,10,0
+MediaPipe Heavy,48,0,1,48,1,1,0
+MediaPipe Lite,48,0,13,48,13,7,6
+Apple Vision,48,1,1,12,0,0,1
+All,192,1,25,156,24,18,7

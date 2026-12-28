@@ -1,0 +1,146 @@
+.deskStage {
+  display:grid;
+  grid-template-columns:minmax(0, 42fr) minmax(0, 51fr);
+  gap:7%;
+  align-items:center;
+  padding-block:clamp(52px,6vw,110px) clamp(74px,8vw,135px);
+}
+.deskIntro .kicker { justify-content:start; margin-bottom:24px }
+.deskIntro h1 { font-size:clamp(56px,6.9vw,122px); line-height:1.01; text-wrap:balance }
+.deskIntro h1 em, .deskBridge em {
+  display:block;
+  font:italic 1.06em/1.04 Georgia,serif;
+  letter-spacing:-.055em;
+}
+.deskIntro p { margin-block:1.45em 1.2em; max-width:37ch; font-size:clamp(18px,1.5vw,24px); line-height:1.53 }
+.deskFine { margin:16px auto 0; font-size:15px; max-width:44ch; color:var(--muted) }
+.deskMeta, .proofLine, .proofName {
+  font:500 clamp(11px,.95vw,14px)/1.5 var(--mono);
+  letter-spacing:.045em;
+  text-transform:uppercase;
+  color:var(--accent);
+}
+.deskRoutes { display:flex; gap:clamp(10px,1.5vw,24px); margin-top:2em }
+.deskRoutes a { border-bottom:1px solid var(--edge); min-height:44px; padding:8px 2px }
+.deskRoutes a[aria-current],.deskRoutes a:hover { color:var(--accent); border-color:currentColor }
+.deskMethod { align-items:start }
+.deskMethod h2 { font-size:clamp(34px,3.3vw,58px); line-height:1.07; margin-bottom:.6em; text-wrap:balance }
+.deskMethod img { margin:32px 0 12px; width:100%; height:auto; border-radius:12px }
+.deskMethod h3 { line-height:1.15; margin-block:0 .7em; text-wrap:balance }
+.deskMethod p+h3 { margin-top:1.6em }
+.deskMethod figcaption { text-align:left }
+.deskBridge h2 { font-size:clamp(39px,4.8vw,84px) }
+.deskBridge .under { margin:0 }
+.proofBook {
+  position:relative;
+  color-scheme:light;
+  border-radius:12px;
+  padding:clamp(24px,3.3vw,58px);
+  box-shadow:0 8px 0 -3px #b8a997,0 16px 0 -6px #756756,0 25px 38px #0003;
+  scroll-margin-top:18px;
+}
+.proofBook p { font-size:17px; line-height:1.45; margin-top:1em }
+.proofName { margin:0; color:var(--text); font-size:14px; letter-spacing:.095em }
+.proofLine { display:flex; gap:12px; flex-wrap:wrap; justify-content:space-between; border-top:1px solid var(--edge); padding-top:16px; margin-top:13px; color:#84370b }
+.proofBook h3 { font-size:clamp(28px,2.8vw,49px); line-height:1.07; margin:.55em 0; text-wrap:balance }
+.proofRows { display:grid; gap:8px }
+.proofRow { border:1px solid #493e3138; border-radius:7px; display:grid; grid-template-columns:32px 1fr 1fr; align-items:center; text-align:center; padding:14px 7px; background:#fff8ef; color:var(--text); min-height:54px }
+.proofRow span { font:500 14px/1.4 var(--mono); color:#784226; border-right:1px solid #493e3147 }
+.proofRow code { font:16px/1.35 var(--mono); color:inherit }
+.large .proofRow code { font-size:clamp(21px,1.84vw,31px) }
+.proofRow:disabled { cursor:default; opacity:1; -webkit-text-fill-color:currentColor }
+.proofRow:hover:enabled, .proofChoices button:hover { background:#ffebd8; border-color:#9c4815 }
+.proofRow[data-mark="chosen"] { border-style:dashed; border-color:#8b5123 }
+.proofRow[data-mark="changed"] { background:#d9e6d6; border-color:#39573c; box-shadow:inset 5px 0 #39573c }
+.proofBook .pill { margin-top:18px; min-height:46px; background:#241e19; color:white; border:0 }
+.proofBook .pill:hover { background:#914211; color:white }
+.proofChoices, .proofPass, .proofEnd { display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; margin-top:20px }
+.proofChoices button { border:1px solid #57443560; border-radius:7px; padding:12px 14px; min-height:44px }
+.proofPass { border-top:1px dashed #715a3b70; padding-top:18px; row-gap:4px }
+.proofPass :is(button,a), .proofEnd :is(button,a) { display:inline-flex; align-items:center; gap:6px; min-height:38px; font-size:15px; text-decoration:underline; color:#853810 }
+.proofPass svg { width:16px; height:16px }
+.proofPass p:not(:empty) { font-size:14px; margin:0; flex-basis:100% }
+.proofPass p:empty { display:none }
+.proofPass textarea { padding:10px; font:16px var(--mono); width:100%; background:transparent; color:inherit }
+.proofBook section:not([hidden]) + section:not([hidden]) { border-top:3px solid var(--edge); margin-top:44px; padding-top:44px }
+.proofBook section { scroll-margin-top:65px }
+.clockFace { width:min(100%,490px); text-align:center; justify-self:center }
+.dial { position:relative; width:80%; margin:-15px auto 14px; display:grid; place-items:center; color:var(--accent) }
+.dial svg { display:block; width:100%; fill:none; stroke-width:1.6 }
+#dialProgress { stroke-width:5; stroke-linecap:round }
+.dial>div { position:absolute; width:75%; display:grid; justify-items:center; gap:6px }
+#digits { font:500 clamp(50px,5.9vw,84px)/1.16 var(--font); font-variant-numeric:tabular-nums; color:var(--text); letter-spacing:-.055em }
+#dialCue { color:var(--muted); max-width:17ch; font-size:16px; line-height:1.35 }
+.clockFace[data-state="done"] .dial { color:#b7e8c2 }
+.clockFace[data-state="done"] #digits { color:#b7e8c2 }
+.minuteTabs { display:grid; grid-template-columns:repeat(4,1fr); gap:8px }
+.minuteTabs button, #cueType { background:#211e1c; min-height:44px; color:var(--text); border:1px solid #fff4; border-radius:9px; font-size:16px }
+.minuteTabs [aria-pressed=true], .minuteTabs button:enabled:hover { border-color:var(--accent); color:var(--accent); background:#33271f }
+.clockFace :disabled { opacity:.66; cursor:default }
+#tickControls label { display:block; margin:18px 0 6px; text-align:left; font-size:14px; color:var(--muted) }
+#cueType { width:100%; padding:9px 10px }
+.timerActions,#tickDone { display:flex; gap:8px 22px; align-items:center; flex-wrap:wrap; justify-content:center; margin-top:22px }
+.timerActions button:not(.pill), #tickDone a { color:var(--accent); font-size:16px; min-height:44px; text-decoration:underline; text-underline-offset:4px }
+#clockNotice:not(:empty) { margin-top:16px; color:var(--muted); font-size:15px }
+[data-state="done"] #clockNotice:not(:empty) { font:italic 26px/1.35 Georgia,serif; color:var(--text); padding:16px 0; border-top:1px solid var(--edge) }
+@media(max-width:1050px) {
+  .deskStage { gap:4% }
+  .proofBook { padding:23px }
+  .timerActions { gap:3px 17px }
+}
+@media(max-width:820px) {
+  .deskStage { grid-template-columns:100%; gap:28px; padding-top:32px }
+  .deskIntro h1 { font-size:clamp(44px,9vw,67px) }
+  .deskIntro h1 em { display:inline }
+  .deskIntro .kicker { margin-bottom:15px }
+  .deskIntro p { margin-block:.85em; max-width:48ch }
+  .deskRoutes { margin-top:1em }
+  .dial { width:min(76%,300px); margin-block:-10px 10px }
+  .deskFine { margin-bottom:0 }
+  .deskMethod img { max-width:420px }
+  .deskStage .clockFace { max-width:445px }
+  .clock .deskIntro .kicker { display:none }
+}
+@media(max-width:550px) {
+  .deskIntro p { font-size:17px }
+  .deskFine { font-size:14px }
+  .proofBook { padding:20px 16px }
+  .proofRow { padding:12px 0; grid-template-columns:26px 1fr 1fr }
+  .large .proofRow code { font-size:clamp(19px,5.4vw,23px) }
+  .proofBook p { font-size:16px }
+  .proofPass { column-gap:13px }
+  .timerActions .pill { min-height:44px; padding:10px 19px }
+  .minuteTabs button { font-size:14px }
+  #dialCue { font-size:14px }
+  .deskStage { gap:20px }
+}
+@media(max-width:360px) {
+  .deskMeta { font-size:10px }
+  .proofBook { padding-inline:12px }
+  .proofPass :is(button,a),.minuteTabs button { font-size:13px }
+  .timerActions { column-gap:12px }
+  .timerActions button:not(.pill) { font-size:14px }
+  .deskIntro h1 { font-size:40px }
+  .dial { width:83% }
+  #dialCue { font-size:13px }
+}
+@media(max-width:650px){
+  .deskRoutes { gap:clamp(13px,4vw,22px); margin-top:9px; font-size:16px }
+  .deskIntro .kicker {display:none}
+  .deskStage { padding-top:20px }
+  .deskIntro p {font-size:16px}
+  .clock .deskIntro h1 { font-size:clamp(33px,8.5vw,51px) }
+  .clock .deskIntro>p {max-width:39ch}
+  .clock .deskIntro .deskMeta {font-size:10px}
+  .clock .dial {width:min(64vw,234px); margin-bottom:6px}
+  #digits {font-size:44px}
+  #dialCue {font-size:12px}
+  .clock #tickControls label {margin:10px 0 4px}
+  .timerActions {margin-top:13px}
+  .clock .deskStage {padding-top:16px}
+}
+@media(max-width:350px){
+  .deskRoutes{font-size:15px;gap:12px}
+  .clock .dial {width:190px}
+  #digits {font-size:39px}
+}

@@ -1,4 +1,4 @@
-// The three tools use only the current page and lose their state on reload.
+// These tools use only the current page and lose their state on reload.
 ;(() => {
   const byId = id => document.getElementById(id)
   const text = (id, value) => { byId(id).textContent = value }
@@ -27,6 +27,12 @@
     const keys = ['machine','display','source','space']
     wire(keys, () => {
       const [machine,display,source,space] = keys.map(id => byId(id).value)
+      const follow=byId('setupNext')
+      const eligible=machine==='silicon' && display && source==='usb' && space==='clear'
+      const timed=source==='off' || space==='none' || space==='blocked'
+      follow.href=eligible ? (display==='dual'?'access.html#screens':'access.html#side')
+        : timed?'break-timer.html':'spot-the-swap.html'
+      follow.firstChild.textContent=(eligible?'Ask to test this setup':timed?'Start a camera-free timer':'Try the reading challenge')+' '
       const result = (heading, advice, hint, link, label) => {
         text('verdict',heading)
         text('advice',advice)
@@ -87,11 +93,20 @@
     const note = byId('requestText')
     const copy = byId('copyNote')
     copy.hidden = false
+    const chooseInterest=()=>{
+      const topic=location.hash.slice(1)
+      if([...byId('interest').options].some(o=>o.value===topic)){
+        byId('interest').value=topic
+        byId('interest').dispatchEvent(new Event('input'))
+      }
+    }
+    addEventListener('hashchange',chooseInterest)
     wire(['interest'], () => {
       const goal = byId('interest').selectedOptions[0].textContent.toLowerCase()
       note.value = 'Hi Metalhatscats, I’d like to test Plavnomera for Mac. I’m interested in ' + goal + '. Could you let me know if a testing spot opens?'
       text('copyResult','This page never sends or saves your note. A request does not reserve a place.')
     })
+    chooseInterest()
     copy.addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText(note.value)

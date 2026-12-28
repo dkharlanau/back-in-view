@@ -179,3 +179,56 @@
  .legalBody section+section{margin-top:14pt;padding-top:14pt}
  .legalBody a[href^="https://"]::after{content:" (" attr(href) ")";overflow-wrap:anywhere}
 }
+
+/* Let the wordmark and contact link set the space available to the six main links. */
+.mast nav a[aria-current=location]{color:var(--copper)}
+@media(min-width:651px){
+ .mast nav{position:static;transform:none;gap:clamp(10px,1.6vw,32px)}
+}
+@media(min-width:651px) and (max-width:1030px) {
+ .mast nav{font-size:13px;gap:clamp(9px,1.3vw,15px)}
+ .mast nav a[href$="guide.html"] svg{display:none}
+ .mast .outline{font-size:13px;padding-inline:10px;gap:7px}
+ .mast .word{font-size:21px}
+}
+@media(min-width:651px) and (max-width:735px) {
+ .mast nav{font-size:12px;gap:9px}
+ .mast .word{font-size:19px}
+}
+@media(max-width:650px) {
+ .mast nav.open{max-height:calc(100svh - 68px);overflow:auto}
+}
+@media(min-width:651px) and (max-width:790px){
+ .mast .mobilePartners span span{display:none}
+}
+#setupNext { display:flex; max-width:fit-content }
+@media(max-width:650px){
+  .workTabs { justify-content:start; gap:0 16px }
+  .workTabs a { min-height:36px }
+  .testLink { flex-wrap:wrap; gap:0 8px }
+}
+
+/* Put support, evidence and product links in predictable locations on every page. */
+@media screen{
+ footer .resourceLine{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding-block:42px;line-height:1.35}
+ footer .resourceLine>div{display:flex;flex-direction:column;align-items:flex-start}
+ footer .resourceLine strong{font-weight:500;color:var(--text);font-size:16px;margin-bottom:10px}
+ footer .resourceLine a:is([aria-current],:hover,:focus-visible){color:var(--copper);text-decoration:underline}
+}
+@media screen and (max-width:760px){
+ footer .resourceLine{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}
+ footer .resourceLine a{min-height:42px}
+}
+.deskFinding .findingLink{margin-left:clamp(18px,2.3vw,37px)}
+.dataIntro{display:grid;grid-template-columns:1fr 1.23fr;gap:7%;padding:clamp(45px,6vw,105px) 0;border-block:1px solid var(--edge)}
+.dataIntro h2{font-size:clamp(40px,4.5vw,72px);margin-top:20px}
+.dataIntro .under{margin-right:20px}
+@media(max-width:760px){
+ .dataIntro{grid-template-columns:100%;gap:20px}
+ .deskFinding .findingLink{margin-left:0;display:flex}
+}
+/* Preserve the original five-segment mark and its square viewBox. */
+.mast .word img, .end .word img {width:1.07em;height:1.07em;max-width:none;object-fit:contain;flex:none}
+.mast .word, .end .word {gap:.32em}
+.mast .word img.wordmark, .end .word img.wordmark {width:5.84em;height:auto}
+.end .word sup {align-self:flex-start;font:600 .54em/1 var(--font);letter-spacing:normal;margin:.19em 0 0 -.34em}

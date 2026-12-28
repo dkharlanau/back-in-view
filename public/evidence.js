@@ -7,6 +7,9 @@ if (angle) {
     document.getElementById('lensAngle').textContent=n+'° · '+(n===0?'front':n===90?'side':'diagonal')
     document.getElementById('share').textContent=pct+'%'
     document.getElementById('projected').value=pct
+    const rad=n*Math.PI/180
+    const cm=v=>Number((10*v).toFixed(2))+' cm'
+    document.getElementById('distance').textContent=cm(Math.sin(rad))+' across · '+cm(Math.cos(rad))+' towards lens'
     const advice = n===0 ? 'Front view. A lean travels toward the lens. A fixed camera here cannot give Plavnomera a profile.'
       : n===90 ? 'Side view. Frame the near ear and shoulder. Your far hand may be hidden.'
       : 'Diagonal view. Some forward movement travels toward the lens. Move toward the side and check your profile.'

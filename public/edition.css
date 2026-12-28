@@ -2354,10 +2354,17 @@ h2 em {
   margin: 32px 0;
 }
 .sample {
+  line-height: 1.25;
   text-align: left;
+}
+#readout .poseResult a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: .18em;
 }
 .sample img {
   width: 100%;
+  height: auto;
   aspect-ratio: 885/588;
   border-radius: 9px;
 }

@@ -1,0 +1,13 @@
+engine,jpeg,elbow_640,elbow_1280,both,lost,gained,tied,changed,only_640,only_1280
+MediaPipe Full,70,7,7,7,0,0,1,0,,
+MediaPipe Full,86,7,6,6,1,0,0,1,wood-forward-R,
+MediaPipe Full,95,5,5,5,0,0,1,0,,
+MediaPipe Heavy,70,6,6,6,0,0,1,0,,
+MediaPipe Heavy,86,6,6,6,0,0,1,0,,
+MediaPipe Heavy,95,6,6,6,0,0,1,0,,
+MediaPipe Lite,70,5,5,4,1,1,1,1,wood-neutral-R,wood-neutral-L
+MediaPipe Lite,86,6,3,3,3,0,0,1,office-forward-L / wood-neutral-L / wood-neutral-R,
+MediaPipe Lite,95,5,5,4,1,1,1,1,wood-neutral-R,wood-neutral-L
+Apple Vision,70,2,2,2,0,0,1,0,,
+Apple Vision,86,2,2,2,0,0,1,0,,
+Apple Vision,95,2,2,2,0,0,1,0,,

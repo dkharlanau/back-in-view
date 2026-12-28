@@ -11,6 +11,7 @@
 }
 .guideLead img {
   width: 100%;
+  height: auto;
   max-height: 470px;
   object-fit: contain;
   mask-image: linear-gradient(#000 75%, transparent), linear-gradient(to right, transparent, #000 8%);
@@ -189,6 +190,7 @@ aside {
   font-size: 15px;
 }
 aside img {
+  height: auto;
   border-radius: 9px;
   width: 100%;
   background: #151313;

@@ -6,16 +6,43 @@
   "outputDirectory": "public",
   "trailingSlash": false,
   "redirects": [
+    {
+      "source": "/",
+      "has": [{"type": "host", "value": "plavnomera.vercel.app"}],
+      "destination": "https://plavnomera.com/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [{"type": "host", "value": "plavnomera.vercel.app"}],
+      "destination": "https://plavnomera.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{"type": "host", "value": "plavnomera.vercel.app"}],
+      "destination": "https://plavnomera.com/:path*",
+      "permanent": true
+    },
     {"source": "/index.html", "destination": "/", "permanent": true}
   ],
   "headers": [
+    {"source": "/site.webmanifest", "headers": [{"key": "Content-Type", "value": "application/manifest+json; charset=utf-8"}]},
+    {"source": "/assets/health-ai-brief.pdf", "headers": [{"key": "Content-Disposition", "value": "inline"}]},
+    {"source": "/assets/side-webcam-setup.en.vtt", "headers": [{"key": "Content-Type", "value": "text/vtt; charset=utf-8"}]},
+    {"source": "/assets/plavnomera-paired-images-2026-12-27-v1.zip", "headers": [
+      {"key": "Content-Type", "value": "application/zip"},
+      {"key": "Content-Disposition", "value": "attachment; filename=plavnomera-paired-images-2026-12-27-v1.zip"}
+    ]},
+    {"source": "/assets/plavnomera-references.bib", "headers": [
+      {"key": "Content-Type", "value": "application/x-bibtex; charset=utf-8"},
+      {"key": "Content-Disposition", "value": "attachment; filename=plavnomera-references.bib"}
+    ]},
     {"source": "/(.*)", "headers": [
       {"key": "X-Content-Type-Options", "value": "nosniff"},
       {"key": "Referrer-Policy", "value": "no-referrer"},
       {"key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()"},
       {"key": "Content-Security-Policy", "value": "frame-ancestors 'none'; object-src 'none'; base-uri 'none'"}
-    ]},
-    {"source": "/(.*)", "has": [{"type":"host","value":"plavnomera.vercel.app"}],
-     "headers": [{"key":"X-Robots-Tag","value":"noindex, follow"}]}
+    ]}
   ]
 }

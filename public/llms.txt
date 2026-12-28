@@ -4,20 +4,221 @@
 
 By Metalhatscats · Reviewed 2026-12-27
 
-Private prototype. No public download or release date. The physical desk device is a design study.
+Private prototype. No public Mac installer or release date. The physical desk device is a design study.
 Personal feedback. No clinical validation, pain prevention claims or employee assessments.
-The December 2026 replay shows SPINE 1.0 build 9 with rendered input. The current private build is Plavnomera 1.2.0, build 11. It adds weekly detail and a way to hide video while tracking continues.
+The December 2026 replay shows SPINE 1.0 build 9 with rendered input. This guide covers the private Plavnomera 1.3.2 package, build 14. Settings shows the build number and links to the online guide. Hiding the preview leaves tracking active.
 
 Use a separate webcam at shoulder height for the side view. Timers, breathing and manual entries work with capture off.
 A personal habit suggestion needs confirmation to add an entry. Demonstration selects an existing rule.
 The site never requests video. The Mac prototype processes frames locally and keeps a personal journal. Hidden preview keeps capture active. Independent network verification is open.
 
+## Original measurements and calculations
+
+### How far away should a side webcam be?
+
+Start with the height you need to fit in the picture. For a 60 cm span in a 16:9 frame, a 78° diagonal field of view needs about 75.6 cm from the lens to the subject plane. A 78° horizontal field needs about 65.9 cm. Check the actual preview after zoom or cropping.
+
+Ideal rectilinear projection with square pixels. The desired height includes any margin. No tracking accuracy is implied.
+
+[Side Webcam Distance and Field of View Calculator](https://plavnomera.com/webcam-distance.html#answer) · [Distance table](https://plavnomera.com/assets/side-camera-distance-table.csv)
+
+### How often did the side webcam return a usable profile?
+
+Across three ten-second windows at one desk, MediaPipe Full returned a usable profile in 602 of 616 processed frames (97.7%). In window 3 the profile was usable in 202 of 203 frames (99.5%), while the rounded share with a hand-confirmed right elbow angle was 2%. Neither figure measures accuracy.
+
+One desk, one side camera, no independent labels. The four engines saw different movements in a fixed order.
+
+[Side Webcam Benchmarks on Mac](https://plavnomera.com/benchmarks.html#answer) · [Twelve ten-second windows](https://plavnomera.com/assets/side-camera-2026-12-23.csv)
+
+### Does a larger image always give a pose tracker more usable readings?
+
+No. At JPEG quality 86, MediaPipe Lite returned an elbow angle in 6 of 8 illustrated inputs at 640 × 360 and 3 of 8 at 1280 × 720. It returned a profile in all eight at both sizes. These are availability counts on synthetic images. They cannot establish accuracy on people.
+
+Four original illustrations and their reflections. No live camera, joint labels or clinical outcomes.
+
+[Does Higher Image Resolution Help Pose Tracking?](https://plavnomera.com/webcam-resolution.html#answer) · [Results by setting](https://plavnomera.com/assets/pose-image-sizes-2026-12-27.csv) · [All image cases](https://plavnomera.com/assets/pose-image-cases-2026-12-27.csv) · [Paired widths](https://plavnomera.com/assets/pose-width-comparisons-2026-12-27.csv) · [Reflections](https://plavnomera.com/assets/pose-orientation-summary-2026-12-27.csv)
+
+### Can a tracker report 0% even if it accepted a frame?
+
+Yes. With 206 processed frames, one accepted reading is about 0.49%, which rounds to 0%. In Plavnomera’s second MediaPipe Full window, the reported 0% for the right arm permits either zero or one hand-confirmed angle. The original count is unknown.
+
+Possible counts follow from the historical display rule and usable-frame counts. The published table omits the exact arm counts.
+
+[How to Read Rounded Camera Tracking Percentages](https://plavnomera.com/camera-coverage.html#answer) · [Possible frame counts](https://plavnomera.com/assets/camera-count-ranges-2026-12-23.csv) · [Original camera table](https://plavnomera.com/assets/side-camera-2026-12-23.csv)
+
+### Can the same detection count hide different failures?
+
+Yes. At JPEG quality 70, MediaPipe Lite returned an elbow angle for 5 of 8 synthetic inputs at 640 × 360 and 5 of 8 at 1280 × 720. Only 4 inputs worked at both sizes. The upright wooden figure facing right worked only at 640, and its reflection only at 1280. The same swap occurred at quality 95.
+
+Exploratory comparison of four illustrations and their reflections. At quality 86 the counts were 6 and 3. Availability says nothing about angle accuracy.
+
+[Which Elbow Readings Changed at the Same Total?](https://plavnomera.com/webcam-resolution.html#matched-widths) · [Twelve width comparisons](https://plavnomera.com/assets/pose-width-comparisons-2026-12-27.csv) · [Original case table](https://plavnomera.com/assets/pose-image-cases-2026-12-27.csv)
+
+### Can mirroring an image change which joints a pose tracker finds?
+
+In a synthetic comparison, 156 of 192 original and reflected pairs produced a usable profile in both directions. In 24 of those 156 pairs, only one direction produced an elbow angle. The test reflected the input before processing. Mirroring the preview alone leaves the detector input unchanged in Plavnomera.
+
+The same four images recur across engines and settings. These counts cannot establish a preferred side of the desk.
+
+[Elbow Availability in Matched Reflections](https://plavnomera.com/webcam-resolution.html#reflected-pairs) · [Results by engine](https://plavnomera.com/assets/pose-orientation-summary-2026-12-27.csv) · [Original case table](https://plavnomera.com/assets/pose-image-cases-2026-12-27.csv)
+
+### How much does 78° diagonal versus horizontal change webcam distance?
+
+For a 60 cm vertical span in a 16:9 image, a 78° diagonal field of view gives a lens distance of 75.6 cm. A 78° horizontal field gives 65.9 cm. The difference is 9.7 cm in an ideal rectilinear camera model.
+
+The span includes any margin. Zoom, lens distortion and cropping can change the actual view. Check it in the intended capture mode.
+
+[78 Degrees Diagonal vs Horizontal at a Desk](https://plavnomera.com/webcam-distance.html#same-angle) · [Five field angles](https://plavnomera.com/assets/side-camera-distance-table.csv)
+
+## Downloads, comparison and support
+
+### Is Plavnomera available to download?
+
+Plavnomera 1.3.2 (build 14) is in private testing. There is no public Mac installer, price or release date. Anyone can download the desk checklist and camera test data. [Downloads and Mac Release Notes](https://plavnomera.com/download.html#answer)
+
+### Should I use a timer, headphones or a webcam?
+
+A timer can remind you to pause. Compatible headphones can follow head motion. A side webcam can show a change in the position of your head relative to your shoulder. Choose the simplest signal that answers your question. [Compare Mac Posture Apps and Break Timers](https://plavnomera.com/compare.html#answer)
+
+### Who built Plavnomera?
+
+Metalhatscats builds Plavnomera, a private Mac prototype for personal desk reminders. The browser tools are public. The physical desk device is a design study. We have no clinical validation or evidence of a health benefit. [About Plavnomera, the Team and the Evidence](https://plavnomera.com/about.html#answer)
+
+### How do I turn off camera capture in Plavnomera?
+
+Choose Stop camera. Hide video keeps tracking active. Turn off Reopen the selected camera on launch to keep capture off next time. Stopping the camera leaves existing journal entries in place. [Mac Support, Camera Controls and Journal Help](https://plavnomera.com/support.html#answer)
+
+### How do I contact the Plavnomera team?
+
+Contact Metalhatscats through the project contact on LinkedIn for support, privacy questions, corrections or collaboration. LinkedIn may require sign-in. This website has no message form. [Contact Metalhatscats About Plavnomera](https://plavnomera.com/contact.html#answer)
+
+## Free browser tools
+
+### How can I check whether small text makes me lean in?
+
+Compare two unfamiliar passages at different sizes on the same screen. Notice when you move closer. Repeat with a real document and reverse the order. The puzzle records your choices in this tab and cannot measure posture. [Spot the swap](https://plavnomera.com/spot-the-swap.html#answer)
+
+### Can I get a desk reminder without a webcam?
+
+Yes. Set a time and leave this tab open. The timer changes the tab title and shows a prompt when the interval ends. It cannot tell whether you leaned in, took a break or saw the prompt. The private Mac app uses a separate side camera for movement cues. [Quiet break timer](https://plavnomera.com/break-timer.html#answer)
+
 ## Evidence
 
-2026-12-23 · At one desk, none of the four pose engines met the target for both wrists. Right-wrist matches peaked at 2% across twelve 10-second windows. This measures signal availability in that setup. Gesture accuracy remains unknown.
+2026-12-23 · At one desk, none of four pose pipelines met the target for both arms. Hand-confirmed right arm coverage peaked at 2% across twelve 10-second windows. This measures signal availability in that setup. Gesture accuracy remains unknown.
+
+## Side camera placement
+
+### Why use a side webcam to detect a forward lean?
+
+A webcam at the side shows a forward lean as movement across the picture. Plavnomera compares the position of your head with your shoulders and a starting reference. A webcam on the display sees the same lean mainly as movement towards the lens. [Compare the views](https://plavnomera.com/why-side-camera.html#answer)
+
+### Why start at 90°?
+
+For a level, orthographic view at angle θ from the front, a forward displacement d projects across the picture as d × sin θ before image scaling. At 45°, 10 cm gives about 7.07 cm. At 90°, it gives 10 cm. This calculation assumes straight travel and ignores perspective. [Section](https://plavnomera.com/why-side-camera.html#geometry)
+
+[MIT · Foundations of Computer Vision, chapter 5, Imaging](https://visionbook.mit.edu/imaging.html) · [Check all five angles](https://plavnomera.com/webcam-angle.html#projection) · [Try a sideways movement](https://plavnomera.com/webcam-angle.html#reach)
+
+### Does the research apply here?
+
+In a 2012 experiment, human observers estimated some limb angles better with a view perpendicular to the plane of movement. Two 2026 studies of upper-limb tracking also found that the useful view depended on the movement. None tested desk reminders. Plavnomera has no matched front-versus-side accuracy result. [Section](https://plavnomera.com/why-side-camera.html#study)
+
+[Ergonomics · The effect of camera location on observation-based posture estimation (2012)](https://pubmed.ncbi.nlm.nih.gov/22676050/) · [Carnevale et al. · Front and lateral views during upper-limb exercises (2026)](https://iris.cnr.it/handle/20.500.14243/604302) · [Shrestha et al. · Three views of four upper-limb movements, Sensors (2026)](https://www.mdpi.com/1424-8220/26/19/6248) · [What a paired test would need](https://plavnomera.com/front-vs-side-webcam.html#comparison)
+
+### What did the side camera miss?
+
+In three ten-second windows at one desk on 23 December 2026, MediaPipe Full returned usable profiles in 96.6–99.5% of frames. The rounded share of frames with a hand-confirmed right elbow angle was 0–2%. These figures describe signal availability. Gesture accuracy remains unknown. [Section](https://plavnomera.com/why-side-camera.html#evidence)
+
+[Plavnomera · One desk, twelve camera windows, 23 December 2026](https://plavnomera.com/benchmarks.html#windows) · [Check the rounded percentages](https://plavnomera.com/camera-coverage.html#rule) · [Download the underlying CSV](https://plavnomera.com/assets/side-camera-2026-12-23.csv)
+
+### Side camera setup video
+
+See a wooden model from the front and side. Compare two 78° fields of view, catch a cropped wrist and repeat a short framing check at your desk. [Watch the lesson](https://plavnomera.com/side-webcam-setup.html) · [Read the transcript](https://plavnomera.com/side-webcam-setup.html#transcript)
+
+## Desk questions
+
+### How do I check a two-screen desk for forward leaning?
+
+Compare the same task at two text sizes, then move it to the other display. If you use a side webcam, check that it can still see your shoulder as you turn back. [Read the explanation](https://plavnomera.com/two-screen-desk.html#answer)
+
+[Apple · Enlarging content on a Mac](https://support.apple.com/en-gb/guide/mac-help/mchlbc4c53ca/mac) · [Ergonomics · Camera position and observer estimates](https://pubmed.ncbi.nlm.nih.gov/22676050/) · [Plavnomera · Camera geometry simulator](https://plavnomera.com/why-side-camera.html#simulator)
+
+### Does a clear profile mean a webcam can track both hands?
+
+No. In one ten-second Plavnomera test, MediaPipe Full supplied a usable profile in 99.5% of frames. The app had a hand-confirmed right elbow angle in about 2%. Neither number tells us where the hand actually was. [Read the explanation](https://plavnomera.com/missing-wrist.html#answer)
+
+[Plavnomera · Setup, targets and interruptions](https://plavnomera.com/benchmarks.html#windows) · [Original aggregate measurements · CSV](https://plavnomera.com/assets/side-camera-2026-12-23.csv) · [Google AI Edge · Pose Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker)
+
+### Which minutes belong in a forward lean percentage?
+
+Divide leaning time by time with a usable reference. In our sample hour, 23 of 54 observed minutes gives about 43%. Six minutes are unknown. With no observations, there is no rate. [Read the explanation](https://plavnomera.com/missing-minutes.html#answer)
+
+[Plavnomera · The fictional hour on the homepage](https://plavnomera.com/#hour) · [Interactive calculator · Observed and missing time](https://plavnomera.com/desk-habit-analyzer.html#timeStudy) · [Field guide · When a shoulder disappears](https://plavnomera.com/guide/gaps.html)
+
+### Can a longer delay prevent false face touch reminders?
+
+A longer hold filters out brief movements. It can also miss a short chin rest and keep a long yawn. Plavnomera asks for confirmation before adding a suggested habit to the journal. [Read the explanation](https://plavnomera.com/habit-prompts.html#answer)
+
+[Plavnomera · Signal selection and confirmation](https://plavnomera.com/ai-method.html) · [Proposed study · Habit feedback](https://plavnomera.com/habit-feedback.html) · [Workstation research · Visual feedback and self-monitoring](https://pmc.ncbi.nlm.nih.gov/articles/PMC2521871/)
+
+### Can a front webcam detect a forward lean?
+
+A front webcam can capture changes in apparent size as a person approaches. Plavnomera uses a side view because forward travel then crosses the image, making the head’s horizontal movement relative to the shoulders easier to trace. Plavnomera has yet to compare the accuracy of the two views in a matched test. [Read the explanation](https://plavnomera.com/front-vs-side-webcam.html#answer)
+
+[MIT · Foundations of Computer Vision, chapter 5, Imaging](https://visionbook.mit.edu/imaging.html) · [Ergonomics · The effect of camera location on observation-based posture estimation (2012)](https://pubmed.ncbi.nlm.nih.gov/22676050/) · [Carnevale et al. · Front and lateral views during upper-limb exercises (2026)](https://iris.cnr.it/handle/20.500.14243/604302) · [Shrestha et al. · Three views of four upper-limb movements, Sensors (2026)](https://www.mdpi.com/1424-8220/26/19/6248) · [Google AI Edge · MediaPipe Pose Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker) · [Plavnomera · Front, diagonal and side views](https://plavnomera.com/why-side-camera.html#simulator) · [Plavnomera · One desk, twelve camera windows, 23 December 2026](https://plavnomera.com/benchmarks.html#windows)
+
+### Is a 45° webcam angle as useful as a 90° side view?
+
+At 45° from the front, about 71% of a straight forward movement projects across a level, flat camera view. At 90° the full movement projects across it. A diagonal view also mixes in sideways movement. These percentages describe geometry. Detection rates require a separate test. [Read the explanation](https://plavnomera.com/webcam-angle.html#answer)
+
+[MIT · Foundations of Computer Vision, chapter 5, Imaging](https://visionbook.mit.edu/imaging.html) · [Plavnomera · Front, diagonal and side views](https://plavnomera.com/why-side-camera.html#simulator) · [Plavnomera · What changes under perspective](https://plavnomera.com/front-vs-side-webcam.html#perspective) · [Plavnomera · A two-display desk](https://plavnomera.com/two-screen-desk.html)
+
+### Which side of the desk should a posture webcam go on?
+
+Start on either side at seated shoulder height, looking across the chair. Choose a private view that keeps the head and shoulder in frame through a normal task. For a hand gesture, try the side of the hand you need and check whether the wrist stays visible. [Read the explanation](https://plavnomera.com/which-side-for-webcam.html#answer)
+
+[Plavnomera · External webcam setup on Mac](https://plavnomera.com/guide/external-webcam.html) · [Plavnomera · One desk, twelve camera windows, 23 December 2026](https://plavnomera.com/benchmarks.html#windows) · [Plavnomera · Hand-confirmed arm readings by window](https://plavnomera.com/missing-wrist.html) · [Plavnomera · How to stop camera capture](https://plavnomera.com/ai-method.html#privacy)
+
+### When should I recalibrate the side camera in Plavnomera?
+
+Take a fresh three-second reference after changing the camera, angle, capture zoom or usual chair position. Check the facing direction in the unmirrored image, lean forward briefly and return. Plavnomera compares projected points with that reference. It cannot measure spinal curvature. [Read the explanation](https://plavnomera.com/posture-camera-calibration.html#answer)
+
+[Plavnomera · External webcam setup on Mac](https://plavnomera.com/guide/external-webcam.html) · [Plavnomera · Personal reference](https://plavnomera.com/guide/reference.html) · [Plavnomera · Projected points and angles](https://plavnomera.com/guide/landmarks.html) · [Google AI Edge · MediaPipe Pose Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker)
+
+## Collaboration proposals
+
+We invite microphone makers to test when a desk reminder should stay quiet. A host leans towards a microphone to speak. A listener leans the same distance to read small text. A side camera alone cannot tell those intentions apart. [Microphone makers](https://plavnomera.com/collaboration.html#microphones)
+
+We invite health AI teams to compare a suggested journal entry with manual logging. Start with one habit a person has chosen to track and a lookalike movement that should never count. [Health AI teams](https://plavnomera.com/collaboration.html#health-ai)
 
 ## Pages and data
 
+- [How to set up a side webcam at your desk (54-second video and transcript)](https://plavnomera.com/side-webcam-setup.html)
+- [Paired image calculation with CSVs and Python (ZIP)](https://plavnomera.com/assets/plavnomera-paired-images-2026-12-27-v1.zip)
+- [Two 78° specifications compared (PNG)](https://plavnomera.com/assets/side-webcam-78-degrees.png)
+- [Does Higher Image Resolution Help Pose Tracking?](https://plavnomera.com/webcam-resolution.html)
+- [Side Webcam Distance and Field of View Calculator](https://plavnomera.com/webcam-distance.html)
+- [How to Read Rounded Camera Tracking Percentages](https://plavnomera.com/camera-coverage.html)
+- [Plavnomera Research Findings, Sources and Data](https://plavnomera.com/findings.html)
+- [Source index and limitations (JSON)](https://plavnomera.com/findings.json)
+- [Research references (BibTeX)](https://plavnomera.com/assets/plavnomera-references.bib)
+- [Downloads and Mac Release Notes](https://plavnomera.com/download.html)
+- [Compare Mac Posture Apps and Break Timers](https://plavnomera.com/compare.html)
+- [About Plavnomera, the Team and the Evidence](https://plavnomera.com/about.html)
+- [Mac Support, Camera Controls and Journal Help](https://plavnomera.com/support.html)
+- [Contact Metalhatscats About Plavnomera](https://plavnomera.com/contact.html)
+- [Printable desk checklist (PDF)](https://plavnomera.com/assets/desk-checklist.pdf)
+- [Spot the swap](https://plavnomera.com/spot-the-swap.html)
+- [Quiet break timer](https://plavnomera.com/break-timer.html)
+- [Site map](https://plavnomera.com/sitemap.html)
+- [Desk stories](https://plavnomera.com/stories.html)
+- [The second screen and the missing comma](https://plavnomera.com/two-screen-desk.html)
+- [The wrist that disappeared](https://plavnomera.com/missing-wrist.html)
+- [Where did those six minutes go?](https://plavnomera.com/missing-minutes.html)
+- [The proofreader and the false alarm](https://plavnomera.com/habit-prompts.html)
+- [One lean, two pictures](https://plavnomera.com/front-vs-side-webcam.html)
+- [The corner of the desk](https://plavnomera.com/webcam-angle.html)
+- [A shelf on the left](https://plavnomera.com/which-side-for-webcam.html)
+- [The chair moved too](https://plavnomera.com/posture-camera-calibration.html)
 - [Privacy Policy](https://plavnomera.com/privacy.html)
 - [Cookie and Storage Notice](https://plavnomera.com/cookies.html)
 - [Terms of Use](https://plavnomera.com/terms.html)
@@ -34,7 +235,7 @@ The site never requests video. The Mac prototype processes frames locally and ke
 - [Webcam or AirPods?](https://plavnomera.com/guide/webcam-vs-airpods.html)
 - [Desk problems and practical adjustments](https://plavnomera.com/problems.html)
 - [Research and proposed studies](https://plavnomera.com/research.html)
-- [Why an external webcam?](https://plavnomera.com/why-side-camera.html)
+- [Why a side camera?](https://plavnomera.com/why-side-camera.html)
 - [How the AI works](https://plavnomera.com/ai-method.html)
 - [Camera benchmarks](https://plavnomera.com/benchmarks.html)
 - [Desk reviews](https://plavnomera.com/reviews.html)
@@ -42,6 +243,7 @@ The site never requests video. The Mac prototype processes frames locally and ke
 - [Device notebook](https://plavnomera.com/device-lab.html)
 - [Credits and rights](https://plavnomera.com/rights.html)
 - [Camera data and privacy](https://plavnomera.com/guide/records.html)
+- [Collaboration for microphone makers and health AI teams](https://plavnomera.com/collaboration.html)
 - [Health AI partnerships and contact](https://plavnomera.com/health-ai.html)
 - [Twelve live camera windows (CSV)](https://plavnomera.com/assets/side-camera-2026-12-23.csv)
 - [Project facts (JSON)](https://plavnomera.com/plavnomera.json)

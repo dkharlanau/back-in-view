@@ -1,50 +1,403 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://plavnomera.com/</loc></url>
-<url><loc>https://plavnomera.com/research.html</loc></url>
-<url><loc>https://plavnomera.com/why-side-camera.html</loc></url>
-<url><loc>https://plavnomera.com/ai-method.html</loc></url>
-<url><loc>https://plavnomera.com/benchmarks.html</loc></url>
-<url><loc>https://plavnomera.com/reviews.html</loc></url>
-<url><loc>https://plavnomera.com/reading.html</loc></url>
-<url><loc>https://plavnomera.com/device-lab.html</loc></url>
-<url><loc>https://plavnomera.com/rights.html</loc></url>
-<url><loc>https://plavnomera.com/privacy.html</loc></url>
-<url><loc>https://plavnomera.com/cookies.html</loc></url>
-<url><loc>https://plavnomera.com/terms.html</loc></url>
-<url><loc>https://plavnomera.com/trademarks.html</loc></url>
-<url><loc>https://plavnomera.com/copyright.html</loc></url>
-<url><loc>https://plavnomera.com/problems.html</loc></url>
-<url><loc>https://plavnomera.com/health-ai.html</loc></url>
-<url><loc>https://plavnomera.com/habit-feedback.html</loc></url>
-<url><loc>https://plavnomera.com/webcam-evaluation.html</loc></url>
-<url><loc>https://plavnomera.com/ambient-feedback.html</loc></url>
-<url><loc>https://plavnomera.com/guide.html</loc></url>
-<url><loc>https://plavnomera.com/guide/reference.html</loc></url>
-<url><loc>https://plavnomera.com/guide/landmarks.html</loc></url>
-<url><loc>https://plavnomera.com/guide/gaps.html</loc></url>
-<url><loc>https://plavnomera.com/guide/permission.html</loc></url>
-<url><loc>https://plavnomera.com/guide/records.html</loc></url>
-<url><loc>https://plavnomera.com/guide/baseline.html</loc></url>
-<url><loc>https://plavnomera.com/guide/joints.html</loc></url>
-<url><loc>https://plavnomera.com/guide/shell.html</loc></url>
-<url><loc>https://plavnomera.com/guide/cranks.html</loc></url>
-<url><loc>https://plavnomera.com/guide/signal.html</loc></url>
-<url><loc>https://plavnomera.com/guide/interlock.html</loc></url>
-<url><loc>https://plavnomera.com/guide/light.html</loc></url>
-<url><loc>https://plavnomera.com/guide/attention.html</loc></url>
-<url><loc>https://plavnomera.com/guide/timing.html</loc></url>
-<url><loc>https://plavnomera.com/guide/recovery.html</loc></url>
-<url><loc>https://plavnomera.com/guide/handoff.html</loc></url>
-<url><loc>https://plavnomera.com/guide/events.html</loc></url>
-<url><loc>https://plavnomera.com/guide/evidence.html</loc></url>
-<url><loc>https://plavnomera.com/guide/external-webcam.html</loc></url>
-<url><loc>https://plavnomera.com/guide/desk-habits.html</loc></url>
-<url><loc>https://plavnomera.com/guide/posture-reminders.html</loc></url>
-<url><loc>https://plavnomera.com/guide/face-touch.html</loc></url>
-<url><loc>https://plavnomera.com/guide/coding.html</loc></url>
-<url><loc>https://plavnomera.com/guide/webcam-vs-airpods.html</loc></url>
-<url><loc>https://plavnomera.com/tools.html</loc></url>
-<url><loc>https://plavnomera.com/desk-habit-analyzer.html</loc></url>
-<url><loc>https://plavnomera.com/access.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://plavnomera.com/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/figure.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/close-up.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/tracking.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/analytics.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/lab0.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/lab1.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/lab2.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/profile-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/angle-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/shelf-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/chair-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/posture.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/rear.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/research.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/posture.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/lab0.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/lab1.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/lab2.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/why-side-camera.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/profile-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/angle-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/shelf-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/chair-1536.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/ai-method.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/tracking.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/benchmarks.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/reviews.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/figure.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/reading.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/lab1.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/device-lab.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/rear.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/tracking.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/glow.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/inside-9.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/rights.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/day.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/privacy.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/cookies.html</loc>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/terms.html</loc>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/trademarks.html</loc>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/copyright.html</loc>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/problems.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/figure.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/health-ai.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/close-up.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/tracking.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/habit-feedback.html</loc>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/webcam-evaluation.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/lab0.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/ambient-feedback.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/tracking.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/glow.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/posture.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/collaboration.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/collaboration/desk-1536.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/figure.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/reference.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/tracker.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/landmarks.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/figure.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/gaps.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/tracker.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/permission.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/today.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/records.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/today.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/baseline.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/tracker.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/joints.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/inside-0.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/shell.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/unit-0.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/cranks.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/base-0.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/signal.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/base-7.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/interlock.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/inside-23.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/light.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/rear.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/attention.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/figure.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/timing.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/focus.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/recovery.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/breath.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/handoff.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/today.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/events.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/focus.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/evidence.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/case-7.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/external-webcam.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/lab0.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/tracker.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/desk-habits.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/hour.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/analytics.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/posture-reminders.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/lab0.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/lab1.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/lab2.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/sample2.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/face-touch.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/today.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/coding.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/hour.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/guide/webcam-vs-airpods.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/figure.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/spot-the-swap.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/screens-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/break-timer.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/chair-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/tools.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/lab0.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/desk-habit-analyzer.html</loc>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/access.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/stories.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/screens-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/wrist-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/hour-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/cue-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/profile-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/angle-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/shelf-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/chair-1536.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/two-screen-desk.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/screens-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/lab1.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/wrist-1536.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/missing-wrist.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/wrist-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/hour-1536.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/missing-minutes.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/hour-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/cue-1536.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/habit-prompts.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/cue-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/profile-1536.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/front-vs-side-webcam.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/profile-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/angle-1536.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/webcam-angle.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/angle-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/shelf-1536.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/which-side-for-webcam.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/shelf-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/chair-1536.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/posture-camera-calibration.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/chair-1536.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/screens-1536.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/download.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/shelf-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/compare.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/hour-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/about.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/profile-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/support.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/screens-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/contact.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/cue-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/back-health.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/figure.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/back-lower-back-pain.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/posture.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/back-neck-pain.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/figure.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/back-mid-back-pain.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/close-up.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/back-sciatica.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/posture.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/back-herniated-disc.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/close-up.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/back-spinal-stenosis.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/posture.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/back-scoliosis.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/figure.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/back-persistent-back-pain.html</loc>
+    <image:image><image:loc>https://plavnomera.com/assets/edition/figure.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/webcam-resolution.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/wrist-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/webcam-distance.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/shelf-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://plavnomera.com/assets/side-webcam-78-degrees.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/camera-coverage.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/hour-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/findings.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/stories/angle-960.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/side-webcam-setup.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://plavnomera.com/assets/side-webcam-setup.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://plavnomera.com/assets/side-webcam-setup.jpg</video:thumbnail_loc>
+      <video:title>How to set up a side webcam at your desk</video:title>
+      <video:description>See a wooden model from the front and side. Compare two 78° fields of view, catch a cropped wrist and repeat a short framing check at your desk.</video:description>
+      <video:content_loc>https://plavnomera.com/assets/side-webcam-setup.mp4</video:content_loc>
+      <video:duration>54</video:duration>
+      <video:publication_date>2026-12-27T21:11:07Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://plavnomera.com/sitemap.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
 </urlset>

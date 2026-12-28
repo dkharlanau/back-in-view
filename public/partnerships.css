@@ -1,10 +1,10 @@
 /* Partnership and pilot pages share one reading rhythm with the demonstration. */
-:is(.partner,.pilot) main { overflow: clip }
-:is(.partner,.pilot) main em {
+:is(.partner,.pilot,.collaboration) main { overflow: clip }
+:is(.partner,.pilot,.collaboration) main em {
   font:italic 1.065em/1.03 Georgia,"Times New Roman",serif; letter-spacing:-.05em;
 }
-:is(.partner,.pilot) main :is(h1,h2) { text-wrap:balance }
-:is(.partner,.pilot) main p { font-size:clamp(16px,1.24vw,21px); line-height:1.58; max-width:48ch; letter-spacing:-.013em }
+:is(.partner,.pilot,.collaboration) main :is(h1,h2) { text-wrap:balance }
+:is(.partner,.pilot,.collaboration) main p { font-size:clamp(16px,1.24vw,21px); line-height:1.58; max-width:48ch; letter-spacing:-.013em }
 .caseHero,.routes,.caseProof,.caseBasis,.caseMethod,.outcome,.contactCase,.groundRules {
  display:grid;grid-template-columns:minmax(0,45fr) minmax(0,50fr);gap:7%;align-items:center;
  padding-block:clamp(70px,8vw,136px);
@@ -20,7 +20,7 @@
 .caseHero > div > p { max-width:39ch }
 .caseActions {display:flex;align-items:center;flex-wrap:wrap;gap:10px clamp(20px,2vw,44px);margin-top:32px}
 .caseActions .under {margin:0}
-:is(.partner,.pilot) .pill {min-height:50px;padding-inline:22px;gap:20px}
+:is(.partner,.pilot,.collaboration) .pill {min-height:50px;padding-inline:22px;gap:20px}
 .briefLink span {font:11px var(--mono); color:var(--muted)}
 .trail,.adjacent {display:flex;align-items:center;flex-wrap:wrap;gap:24px}
 .trail {justify-content:space-between;padding-top:27px;font-size:14px;color:var(--muted)}
@@ -42,10 +42,10 @@
 .triptych a::before {content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(transparent 54%,#170d0577 68%,#0d0a08e8 94%);box-shadow:inset 0 0 0 1px #ffdec95a;z-index:-1}
 .triptych span {position:absolute;bottom:10%;width:100%;display:flex;justify-content:center;align-items:center;gap:.4em;font-size:clamp(14px,1.26vw,22px);letter-spacing:-.03em}
 .triptych span svg {color:var(--copper);width:1.04em;height:1.04em}
-:is(.partner,.pilot) :is(h2,h3) {font-weight:550}
-:is(.partner,.pilot) h2 {font-size:clamp(43px,4.65vw,82px);letter-spacing:-.05em;word-spacing:.04em}
-:is(.partner,.pilot) h3 {font-size:clamp(23px,2.13vw,34px);letter-spacing:-.045em;line-height:1.18}
-:is(.partner,.pilot) .eyebrow + h2,.contactCase h2 {margin-top:22px}
+:is(.partner,.pilot,.collaboration) :is(h2,h3) {font-weight:550}
+:is(.partner,.pilot,.collaboration) h2 {font-size:clamp(43px,4.65vw,82px);letter-spacing:-.05em;word-spacing:.04em}
+:is(.partner,.pilot,.collaboration) h3 {font-size:clamp(23px,2.13vw,34px);letter-spacing:-.045em;line-height:1.18}
+:is(.partner,.pilot,.collaboration) .eyebrow + h2,.contactCase h2 {margin-top:22px}
 .routes,.caseBasis,.caseMethod,.outcome,.groundRules {align-items:start}
 .routes {grid-template-columns:40fr 53fr}
 .routes h2 em,.caseProof h2 em,.contactCase h2 em,.outcome h2 em {display:block}
@@ -79,7 +79,7 @@
 .introNote #draft {font-size:clamp(18px,1.45vw,25px);color:var(--text);line-height:1.48;letter-spacing:-.02em}
 .introNote > div {display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:15px}
 .introNote .under {margin-top:0}
-:is(.pilot,.partner) .introNote .caseFine,#copyStatus {font-size:14px;line-height:1.55}
+:is(.pilot,.partner,.collaboration) .introNote .caseFine,#copyStatus {font-size:14px;line-height:1.55}
 #copyStatus {color:var(--copper)}
 .demoPanel {max-width:740px;width:100%;margin:0 auto;position:relative}
 .demoPanel:before {content:"";position:absolute;inset:-30% -22%;background:radial-gradient(closest-side,#b15e2945,transparent 90%);z-index:-1;pointer-events:none}
@@ -107,7 +107,7 @@
 #demoCount {color:var(--copper)}
 .promptContent {flex-direction:column;text-align:center;padding:7% 3% 8%}
 .gestureLogo {position:relative;display:grid;place-items:center;width:clamp(72px,6.5vw,118px);aspect-ratio:1;border:1px solid #ffc77c8c;border-radius:50%;box-shadow:0 0 0 10px #ffcc7c0d,0 0 40px #ffb97c23}
-.gestureLogo img {width:57%;height:auto}
+.gestureLogo img {width:auto;height:60%}
 .pilot .promptContent p {font-size:15px;letter-spacing:.01em;margin:28px 0 10px}
 .pilot .promptContent h2 {font-size:clamp(25px,2.49vw,43px);letter-spacing:-.049em}
 .sampleBtns {gap:12px;margin-top:27px}
